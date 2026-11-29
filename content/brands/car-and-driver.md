@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 1866 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1870 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -19,6 +19,46 @@ Generated internal notes from 1866 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/news/a74552738/aptera-motors-first-customer-car/)
+
+### Shopping the 2025 Kia Telluride vs. the 2027 Kia Telluride
+
+- Model/program: Shopping the 2025 Kia Telluride vs. the 2027 Kia Telluride
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74554253/2025-kia-telluride-vs-2027-kia-telluride-shopping/)
+
+### Four Prototype Swedish EVs Are Coming Up for Auction
+
+- Model/program: Four Prototype Swedish EVs Are Coming Up for Auction
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74552798/swedish-evs-nevs-saab-auction/)
+
+### Perfectly Parsimonious: 1962 Plymouth Wagon on BaT
+
+- Model/program: Perfectly Parsimonious: 1962 Plymouth Wagon on BaT
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74532672/1962-plymouth-wagon-bring-a-trailer-auction/)
+
+### For Volkswagen of America, a Full-Size Pickup Truck and SUV Are Crucial
+
+- Model/program: For Volkswagen of America, a Full-Size Pickup Truck and SUV Are Crucial
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74532705/volkswagen-america-future-big-pickup-suv/)
 
 ### Gooseneck Hitches Explained
 

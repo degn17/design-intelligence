@@ -2,13 +2,103 @@
 
 ## Current positioning
 
-Generated internal notes from 2505 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2514 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Tesla's FSD Update Looks Like Something Out Of A Video Game
+
+- Model/program: Tesla's FSD Update Looks Like Something Out Of A Video Game
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2326624/tesla-fsd-update-v15/)
+
+### Does Pre-Filling Your Oil Filter Really Make A Difference?
+
+- Model/program: Does Pre-Filling Your Oil Filter Really Make A Difference?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2326741/do-you-need-to-pre-fill-oil-filter/)
+
+### How To Clean Engine Oil From Concrete Floors
+
+- Model/program: How To Clean Engine Oil From Concrete Floors
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325367/how-to-clean-engine-oil-concrete-floors-garage-driveway/)
+
+### Replacing The Battery In A 10-Year Old Tesla Isn't Cheap, But It's Cheaper Than A New Car
+
+- Model/program: Replacing The Battery In A 10-Year Old Tesla Isn't Cheap, But It's Cheaper Than A New Car
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325322/cost-replace-battery-10-year-old-tesla/)
+
+### Why Subaru Engines Work Well In Small Airplanes
+
+- Model/program: Why Subaru Engines Work Well In Small Airplanes
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325318/why-subaru-engine-boxer-works-well-small-airplane/)
+
+### Genesis Won't Confirm New G70, But It's Product Boss Knows Why It Matters
+
+- Model/program: Genesis Won't Confirm New G70, But It's Product Boss Knows Why It Matters
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2326658/genesis-product-boss-comments-new-g70/)
+
+### Why Some Automakers Don't Want You Reusing The Oil Drain Plug
+
+- Model/program: Why Some Automakers Don't Want You Reusing The Oil Drain Plug
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325146/single-use-oil-drain-plug-reason-explained/)
+
+### What Is Top Tier Gas, And Is It Really Better For Your Car?
+
+- Model/program: What Is Top Tier Gas, And Is It Really Better For Your Car?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325131/top-tier-gas-explained/)
+
+### 5 Reliable Used Cars Cheaper Than A Family Trip To Disney
+
+- Model/program: 5 Reliable Used Cars Cheaper Than A Family Trip To Disney
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325130/reliable-used-cars-cheaper-than-disney-trip/)
 
 ### Toyota Just Updated Its $21k Three-Row SUV-Minivan Mashup In India
 
