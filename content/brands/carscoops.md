@@ -2,13 +2,103 @@
 
 ## Current positioning
 
-Generated internal notes from 2514 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2523 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### A Chinese Hybrid Just Towed A Boeing 747 On Two Wheels
+
+- Model/program: A Chinese Hybrid Just Towed A Boeing 747 On Two Wheels
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2327651/denza-bao-5-uk-tow-test/)
+
+### What Made The Buick GNX So Much More Expensive Than The Grand National?
+
+- Model/program: What Made The Buick GNX So Much More Expensive Than The Grand National?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325978/grand-national-vs-gnx-hardware-differences/)
+
+### Ford F-150 Coyote Vs. EcoBoost: Which Is Superior For Towing?
+
+- Model/program: Ford F-150 Coyote Vs. EcoBoost: Which Is Superior For Towing?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2326994/ford-f150-coyote-vs-ecoboost-which-better-towing/)
+
+### Is Your Engine Safe After Mixing Synthetic And Regular Oil?
+
+- Model/program: Is Your Engine Safe After Mixing Synthetic And Regular Oil?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325618/can-you-mix-regular-and-synthetic-oil/)
+
+### Mazda Skyactiv Engines: How Reliable Are They Really?
+
+- Model/program: Mazda Skyactiv Engines: How Reliable Are They Really?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2326843/mazda-skyactiv-why-reliability-reputation/)
+
+### The Aston Martin DB12 S Is A Sexy GT That Feels Like A Sports Car
+
+- Model/program: The Aston Martin DB12 S Is A Sexy GT That Feels Like A Sports Car
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2328002/2026-aston-martin-db12-s-review/)
+
+### This Is What Happens When Your Car Outlives Its Software Support
+
+- Model/program: This Is What Happens When Your Car Outlives Its Software Support
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325311/what-happens-when-car-outlives-software-support/)
+
+### Can A Tonneau Cover Really Improve A Pickup Truck's Fuel Mileage?
+
+- Model/program: Can A Tonneau Cover Really Improve A Pickup Truck's Fuel Mileage?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325138/can-tonneau-cover-improve-pickup-truck-gas-diesel-fuel-mileage/)
+
+### How Well Do Fuel Stabilizers Work, And Will They Harm Your Engine?
+
+- Model/program: How Well Do Fuel Stabilizers Work, And Will They Harm Your Engine?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2325135/how-well-fuel-stabilizers-work-will-they-harm-engine/)
 
 ### Tesla's FSD Update Looks Like Something Out Of A Video Game
 

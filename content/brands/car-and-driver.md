@@ -2,13 +2,33 @@
 
 ## Current positioning
 
-Generated internal notes from 1870 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1872 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Encouraging the Next Generation of Automotive Engineers with Hyundai and Genesis
+
+- Model/program: Encouraging the Next Generation of Automotive Engineers with Hyundai and Genesis
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74444046/hyundai-genesis-steam-program-engineering-for-kids/)
+
+### Volkswagen of America Faces Crunch Time with New Models on the Horizon
+
+- Model/program: Volkswagen of America Faces Crunch Time with New Models on the Horizon
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74534021/volkswagen-of-america-future-product/)
 
 ### Aptera Motors Has Finally Delivered Its First Customer Car
 
