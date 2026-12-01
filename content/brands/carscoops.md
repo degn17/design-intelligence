@@ -2,13 +2,153 @@
 
 ## Current positioning
 
-Generated internal notes from 2523 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2537 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### GTA 6 Users Are Bringing A Trailer To Restore Abandoned In-Game Classics
+
+- Model/program: GTA 6 Users Are Bringing A Trailer To Restore Abandoned In-Game Classics
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331915/gta-6-bring-a-trailer/)
+
+### 2028 BMW M3 Touring Spied For The First Time
+
+- Model/program: 2028 BMW M3 Touring Spied For The First Time
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331987/2028-bmw-m3-touring-spied/)
+
+### Hyundai Just Slapped A Palisade Face On A Minivan You Can't Buy
+
+- Model/program: Hyundai Just Slapped A Palisade Face On A Minivan You Can't Buy
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331905/hyundai-custo-minivan-facelift/)
+
+### KGM Rexton Reborn With Jeep Looks, Trades Ladder Frame For Chinese Underpinnings
+
+- Model/program: KGM Rexton Reborn With Jeep Looks, Trades Ladder Frame For Chinese Underpinnings
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331862/kgm-rexton-phev/)
+
+### This Mercedes GLE Might Be One Of Mansory's Wackiest Creations
+
+- Model/program: This Mercedes GLE Might Be One Of Mansory's Wackiest Creations
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330442/mansory-mercedes-gle-63-amg/)
+
+### Waymo Issues Two Important Safety Recalls On The Same Day
+
+- Model/program: Waymo Issues Two Important Safety Recalls On The Same Day
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330419/waymo-issues-two-safety-recalls-same-day/)
+
+### McLaren Is Suing Gordon Murray Over The S1's Design
+
+- Model/program: McLaren Is Suing Gordon Murray Over The S1's Design
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331502/gordon-murray-mclaren-f1-lawsuit/)
+
+### Japan Wants To Standardize Certain Auto Parts; Honda, Toyota, Nissan On Board
+
+- Model/program: Japan Wants To Standardize Certain Auto Parts; Honda, Toyota, Nissan On Board
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331427/honda-nissan-toyota-standardize-parts-japan/)
+
+### Jeep Avenger Finally Lives Up To Its Name With Marvel Special Edition
+
+- Model/program: Jeep Avenger Finally Lives Up To Its Name With Marvel Special Edition
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331379/jeep-avenger-marvel-special-edition-brazil/)
+
+### Toyota Ships The US-Built Camry To Japan, And It's Cheaper There Than In America
+
+- Model/program: Toyota Ships The US-Built Camry To Japan, And It's Cheaper There Than In America
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330406/toyota-camry-in-japan-cheaper-than-america/)
+
+### School Buses Stop At Railroad Crossings To Prevent Accidents, But The Government Says They Might Be Causing Even More
+
+- Model/program: School Buses Stop At Railroad Crossings To Prevent Accidents, But The Government Says They Might Be Causing Even More
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331150/school-bus-railroad-track-rule-change/)
+
+### BMW X5M EV Could Have 900 HP, But The V8 Version Lives On
+
+- Model/program: BMW X5M EV Could Have 900 HP, But The V8 Version Lives On
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330527/bmw-x5m-spy-shots-v8/)
+
+### Distracted Driving's Final Boss Caught With 7 Screens On His Dashboard
+
+- Model/program: Distracted Driving's Final Boss Caught With 7 Screens On His Dashboard
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330465/distracted-driving-final-boss-caught-7-screens-dashboard/)
+
+### Toyota Teases Range-Extender Highlander Packed With Chinese Tech
+
+- Model/program: Toyota Teases Range-Extender Highlander Packed With Chinese Tech
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330475/toyota-highlander-9x/)
 
 ### A Chinese Hybrid Just Towed A Boeing 747 On Two Wheels
 

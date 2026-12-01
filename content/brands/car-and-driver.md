@@ -2,13 +2,173 @@
 
 ## Current positioning
 
-Generated internal notes from 1872 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1888 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### How to Light Up Your Car for the Holidays Without Getting Lit Up by the Cops
+
+- Model/program: How to Light Up Your Car for the Holidays Without Getting Lit Up by the Cops
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74567895/how-to-light-up-car-holiday-decorations/)
+
+### View Photos of the 1977 Dodge Colt Mileage Maker
+
+- Model/program: View Photos of the 1977 Dodge Colt Mileage Maker
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74567949/1977-dodge-colt-mileage-maker-archive-test-gallery/)
+
+### 1977 Dodge Colt Mileage Maker Test: That Isn’t All It Does
+
+- Model/program: 1977 Dodge Colt Mileage Maker Test: That Isn’t All It Does
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74388783/1977-dodge-colt-mileage-maker-archive-test/)
+
+### 2027 Volvo EX90
+
+- Model/program: 2027 Volvo EX90
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/volvo/ex90)
+
+### 2027 Volkswagen Atlas Cross Sport
+
+- Model/program: 2027 Volkswagen Atlas Cross Sport
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/volkswagen/atlas-cross-sport)
+
+### A Next-Generation Hemi V-8 Is Reportedly Under Development
+
+- Model/program: A Next-Generation Hemi V-8 Is Reportedly Under Development
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74568545/new-hemi-v8-engine-development-report/)
+
+### Ford’s Le Mans Hypercar Ad Hides a Mustang Cobra Easter Egg
+
+- Model/program: Ford’s Le Mans Hypercar Ad Hides a Mustang Cobra Easter Egg
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74569030/2028-ford-mustang-cobra-teaser-video/)
+
+### NHTSA Pushing Back Mandate for Automatic Emergency Braking
+
+- Model/program: NHTSA Pushing Back Mandate for Automatic Emergency Braking
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74565904/nhtsa-automatic-emergency-braking-requirement-delayed/)
+
+### McLaren Sues Gordon Murray Brands over the S1’s F1-Shaped Similarities
+
+- Model/program: McLaren Sues Gordon Murray Brands over the S1’s F1-Shaped Similarities
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74567958/mclaren-sues-gordon-murray-over-s1-f1-similarities/)
+
+### Give a Gift They’ll Enjoy All Year
+
+- Model/program: Give a Gift They’ll Enjoy All Year
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/about/a74566064/holiday-gift-subscriptions/)
+
+### 2027 Hyundai Tucson
+
+- Model/program: 2027 Hyundai Tucson
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/hyundai/tucson)
+
+### Volkswagen Is Bringing Back the Manual Golf GTI, but There’s a Catch
+
+- Model/program: Volkswagen Is Bringing Back the Manual Golf GTI, but There’s a Catch
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74564361/volkswagen-golf-gti-1976-manual-limited-edition/)
+
+### View Interior Photos of the 2027 Hyundai Tucson
+
+- Model/program: View Interior Photos of the 2027 Hyundai Tucson
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74520717/2027-hyundai-tucson-drive-interior-gallery/)
+
+### View Exterior Photos of the 2027 Hyundai Tucson
+
+- Model/program: View Exterior Photos of the 2027 Hyundai Tucson
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74520632/2027-hyundai-tucson-drive-exterior-gallery/)
+
+### Driven: Redesigned 2027 Hyundai Tucson Is Chunky and Funky
+
+- Model/program: Driven: Redesigned 2027 Hyundai Tucson Is Chunky and Funky
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74518644/2027-hyundai-tucson-drive/)
+
+### A Grand Tourer, Race Specs, and Combustion Engines Are All in Lamborghini’s Future
+
+- Model/program: A Grand Tourer, Race Specs, and Combustion Engines Are All in Lamborghini’s Future
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74534911/lamborghini-gt-gas-engines-future-plans/)
 
 ### Encouraging the Next Generation of Automotive Engineers with Hyundai and Genesis
 
