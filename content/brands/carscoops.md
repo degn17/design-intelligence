@@ -2,13 +2,133 @@
 
 ## Current positioning
 
-Generated internal notes from 2537 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2557 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Novitec's Ferrari 296 Speciale Has Real Gold Plating
+
+- Model/program: Novitec's Ferrari 296 Speciale Has Real Gold Plating
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332301/novitec-ferrari-296-speciale/)
+
+### You Can Legally Import The Best Lancer Evolution To The U.S. (Or Buy This One)
+
+- Model/program: You Can Legally Import The Best Lancer Evolution To The U.S. (Or Buy This One)
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334098/mitsubishi-lancer-evolution-vii/)
+
+### Hyundai Built A Budget 7-Seater EV That's Smaller Than A Tucson, But You Can't Have It
+
+- Model/program: Hyundai Built A Budget 7-Seater EV That's Smaller Than A Tucson, But You Can't Have It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332194/hyundai-neira-7-seater-ev-smaller-tucson/)
+
+### European Union To Impose Import Quotas On Hybrid Vehicles
+
+- Model/program: European Union To Impose Import Quotas On Hybrid Vehicles
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333900/eu-quotas-hybrids/)
+
+### Honda's Next Ridgeline, Passport, And Accord Will Only Be Hybrids
+
+- Model/program: Honda's Next Ridgeline, Passport, And Accord Will Only Be Hybrids
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333691/honda-ridgeline-passport-accord-hybrid-only/)
+
+### BMW Is Going Maybach Hunting With Alpina B7 And XB7 In 2027
+
+- Model/program: BMW Is Going Maybach Hunting With Alpina B7 And XB7 In 2027
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333557/bmw-alpina-b7-xb7-confirmed-2027/)
+
+### Steve McQueen's Porsche 917K Is Going To Auction For The Second Time In Two Years
+
+- Model/program: Steve McQueen's Porsche 917K Is Going To Auction For The Second Time In Two Years
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333509/steve-mcqueen-porsche-917k-auction/)
+
+### The TVR Griffith Is Finally Happening, 9 Years After Its Unveiling
+
+- Model/program: The TVR Griffith Is Finally Happening, 9 Years After Its Unveiling
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333386/tvr-griffith-return-2028/)
+
+### 4 Automakers Say Their Own Dealers Are Overcharging Them For Repairs
+
+- Model/program: 4 Automakers Say Their Own Dealers Are Overcharging Them For Repairs
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333374/automakers-challenge-new-jersey-repair-law/)
+
+### BMW's Next iX1 Is Going Back To Basics In One Surprising Way
+
+- Model/program: BMW's Next iX1 Is Going Back To Basics In One Surprising Way
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333311/bmw-ix1-spy-shots-handles/)
+
+### Mercedes Believes You Want To Integrate Your Meta Glasses With Your Car
+
+- Model/program: Mercedes Believes You Want To Integrate Your Meta Glasses With Your Car
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333268/mercedes-meta-smart-glasses-integration/)
+
+### Porsche 718 Boxster EV Unmasked In Official Design Sketch
+
+- Model/program: Porsche 718 Boxster EV Unmasked In Official Design Sketch
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333238/porsche-boxster-ev-design-sketch/)
 
 ### GTA 6 Users Are Bringing A Trailer To Restore Abandoned In-Game Classics
 
@@ -49,6 +169,86 @@ Generated internal notes from 2537 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2331862/kgm-rexton-phev/)
+
+### Lamborghini's Next Act Includes A Hybrid GT And Dreams Of Another Rambo Lambo
+
+- Model/program: Lamborghini's Next Act Includes A Hybrid GT And Dreams Of Another Rambo Lambo
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331894/lamborghini-next-hybrid-gt/)
+
+### This Lifted Brabus Police G-Wagon Is Ready For Anything Except A G63
+
+- Model/program: This Lifted Brabus Police G-Wagon Is Ready For Anything Except A G63
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331110/brabus-g-wagon-police-vehicle/)
+
+### Nearly 82,000 Jeep Compass Units Recalled For Being *Checks Notes* Too Fast
+
+- Model/program: Nearly 82,000 Jeep Compass Units Recalled For Being *Checks Notes* Too Fast
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332711/jeep-compass-recall-speed-rating-tires/)
+
+### BYD Offered Some Cars At 50% Off For German Black Friday Sale
+
+- Model/program: BYD Offered Some Cars At 50% Off For German Black Friday Sale
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332693/byd-black-friday-germany-2026/)
+
+### Acura Has Just Launched The Fabulous Integra Type S In Japan
+
+- Model/program: Acura Has Just Launched The Fabulous Integra Type S In Japan
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330973/acura-integra-type-s-japan/)
+
+### Range Rover Is Betting Millions On The Vanity Of Its Wealthiest Buyers
+
+- Model/program: Range Rover Is Betting Millions On The Vanity Of Its Wealthiest Buyers
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332501/range-rover-wealthy-bespoke/)
+
+### Everything Might Be Terrible, But Miata Sales Are Up
+
+- Model/program: Everything Might Be Terrible, But Miata Sales Are Up
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332454/miata-sales-up-dec-1/)
+
+### VinFast Is Spending $370 Million On An Old Mercedes And Nissan Factory
+
+- Model/program: VinFast Is Spending $370 Million On An Old Mercedes And Nissan Factory
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332366/vinfast-buys-mercedes-nissan-factory-mexico/)
 
 ### This Mercedes GLE Might Be One Of Mansory's Wackiest Creations
 

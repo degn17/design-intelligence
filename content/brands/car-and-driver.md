@@ -2,13 +2,143 @@
 
 ## Current positioning
 
-Generated internal notes from 1888 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1908 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### BMW Fined $23.7 Million Over X7 Roof Rails Built in China, Not Mexico
+
+- Model/program: BMW Fined $23.7 Million Over X7 Roof Rails Built in China, Not Mexico
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74591521/bmw-x7-roof-rail-tarrif-fine/)
+
+### BMW Will Reportedly Build a Manual M2 CS as a Memorable Send-Off
+
+- Model/program: BMW Will Reportedly Build a Manual M2 CS as a Memorable Send-Off
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74592025/2028-bmw-m2-cs-handschalter-manual-report/)
+
+### Are Hybrid SUVs Worth the Additional Cost?
+
+- Model/program: Are Hybrid SUVs Worth the Additional Cost?
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/shopping-advice/a74568343/hybrid-suvs-worth-it/)
+
+### Are Hybrid Cars Worth the Extra Cost?
+
+- Model/program: Are Hybrid Cars Worth the Extra Cost?
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/shopping-advice/a46805579/hybrid-cars-worth-it/)
+
+### The Next Nissan Skyline Sports Sedan Sounds Like It Will Have a Manual
+
+- Model/program: The Next Nissan Skyline Sports Sedan Sounds Like It Will Have a Manual
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74591850/nissan-skyline-infiniti-sports-sedan-engine-note-teaser/)
+
+### View Interior Photos of the 2027 Acura MDX
+
+- Model/program: View Interior Photos of the 2027 Acura MDX
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74590229/2027-acura-mdx-updates-pricing-interior-gallery/)
+
+### View Exterior Photos of the 2027 Acura MDX
+
+- Model/program: View Exterior Photos of the 2027 Acura MDX
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74590159/2027-acura-mdx-updates-pricing-exterior-gallery/)
+
+### Ford Recalls 704K Escape and Bronco Sport SUVs After Two Deaths
+
+- Model/program: Ford Recalls 704K Escape and Bronco Sport SUVs After Two Deaths
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74588314/ford-escape-bronco-sport-carbon-monoxide-leak-recall/)
+
+### Tested: Jeep Wrangler Willys 392 Brings Willful Chaos
+
+- Model/program: Tested: Jeep Wrangler Willys 392 Brings Willful Chaos
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74531755/2026-jeep-wrangler-willys-392-test/)
+
+### View Exterior Photos of the 2026 Jeep Wrangler Willys 392
+
+- Model/program: View Exterior Photos of the 2026 Jeep Wrangler Willys 392
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74525999/2026-jeep-wrangler-willys-392-test-exterior-gallery/)
+
+### View Interior Photos of the 2026 Jeep Wrangler Willys 392
+
+- Model/program: View Interior Photos of the 2026 Jeep Wrangler Willys 392
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74526006/2026-jeep-wrangler-willys-392-test-interior-gallery/)
+
+### 2027 Acura MDX Maintains Its Base Price, but the Performance Model Is Missing
+
+- Model/program: 2027 Acura MDX Maintains Its Base Price, but the Performance Model Is Missing
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74581164/2027-acura-mdx-updates-pricing/)
+
+### JLR Returns to the Dakar Rally with the Land Rover Defender D7X-R
+
+- Model/program: JLR Returns to the Dakar Rally with the Land Rover Defender D7X-R
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74581700/jlr-dakar-rally-return-land-rover-defender-d7x-r/)
 
 ### How to Light Up Your Car for the Holidays Without Getting Lit Up by the Cops
 
@@ -59,6 +189,76 @@ Generated internal notes from 1888 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/volkswagen/atlas-cross-sport)
+
+### Jeep Recalls 81,541 Compass SUVs That Could Exceed Tire Speed Rating
+
+- Model/program: Jeep Recalls 81,541 Compass SUVs That Could Exceed Tire Speed Rating
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74579999/jeep-compass-excess-tire-rating-recall/)
+
+### View Interior Photos of the 2027 Lexus TX350
+
+- Model/program: View Interior Photos of the 2027 Lexus TX350
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74580593/2027-lexus-tx350-interior-gallery/)
+
+### View Exterior Photos of the 2027 Lexus TX350
+
+- Model/program: View Exterior Photos of the 2027 Lexus TX350
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74580592/2027-lexus-tx350-exterior-gallery/)
+
+### View Exterior Photos of the 2027 Lexus TX500h
+
+- Model/program: View Exterior Photos of the 2027 Lexus TX500h
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74580595/2027-lexus-tx500h-exterior-gallery/)
+
+### Volvo Drops the Single-Motor EX90 Base Model for 2027
+
+- Model/program: Volvo Drops the Single-Motor EX90 Base Model for 2027
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74579899/2027-volvo-ex90-single-motor-dead/)
+
+### View Interior Photos of the 2027 Lexus TX500h
+
+- Model/program: View Interior Photos of the 2027 Lexus TX500h
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74580596/2027-lexus-tx500h-interior-gallery/)
+
+### Audi Has Quietly Killed Off the Q4 e-tron in the United States
+
+- Model/program: Audi Has Quietly Killed Off the Q4 e-tron in the United States
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74580371/audi-q4-e-tron-discontinued-united-states/)
 
 ### A Next-Generation Hemi V-8 Is Reportedly Under Development
 
