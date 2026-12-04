@@ -2,13 +2,173 @@
 
 ## Current positioning
 
-Generated internal notes from 1908 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1924 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### View Interior Photos of the 2027 Nissan Rogue
+
+- Model/program: View Interior Photos of the 2027 Nissan Rogue
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74603968/2027-nissan-rogue-interior-gallery/)
+
+### View Exterior Photos of the 2027 Nissan Rogue
+
+- Model/program: View Exterior Photos of the 2027 Nissan Rogue
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74603965/2027-nissan-rogue-exterior-gallery/)
+
+### McLaren McL 820, the Upcoming 750S Replacement, Will Use a Hybrid V-6
+
+- Model/program: McLaren McL 820, the Upcoming 750S Replacement, Will Use a Hybrid V-6
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74604163/mclaren-mcl-820-to-use-hybrid-v-6/)
+
+### View Interior Photos of the 2027 Nissan Pathfinder Special Edition
+
+- Model/program: View Interior Photos of the 2027 Nissan Pathfinder Special Edition
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74603772/2027-nissan-pathfinder-special-edition-40-year-anniversary-details-interior-gallery/)
+
+### View Exterior Photos of the 2027 Nissan Pathfinder Special Edition
+
+- Model/program: View Exterior Photos of the 2027 Nissan Pathfinder Special Edition
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74603771/2027-nissan-pathfinder-special-edition-40-year-anniversary-details-exterior-gallery/)
+
+### Report: Audi May Leave the U.S. If Georgia Factory Isn’t Approved
+
+- Model/program: Report: Audi May Leave the U.S. If Georgia Factory Isn’t Approved
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74604282/audi-report-us-market-withdrawal-georgia-factory-approval/)
+
+### One-Owner Toyota MR2 Sports Car Racks up 420,000 Miles in Germany
+
+- Model/program: One-Owner Toyota MR2 Sports Car Racks up 420,000 Miles in Germany
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74603805/one-owner-toyota-mr2-420000-miles-germany/)
+
+### BMW Just Gave Us the First Glimpse at the New 2028 X7 in a Surprising Way
+
+- Model/program: BMW Just Gave Us the First Glimpse at the New 2028 X7 in a Surprising Way
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74603266/2028-bmw-x7-camouflaged-first-look/)
+
+### View Photos of the 1998 Mercedes-Benz SLK
+
+- Model/program: View Photos of the 1998 Mercedes-Benz SLK
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74579042/1998-mercedes-benz-slk-archive-drive-gallery/)
+
+### Driven: 1998 Mercedes-Benz SLK Is Aiming for the Bullseye
+
+- Model/program: Driven: 1998 Mercedes-Benz SLK Is Aiming for the Bullseye
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74509877/1998-mercedes-benz-slk-archive-drive/)
+
+### Hyundai Teases Major Design Changes for Upcoming Santa Fe Facelift
+
+- Model/program: Hyundai Teases Major Design Changes for Upcoming Santa Fe Facelift
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74601640/2028-hyundai-santa-fe-facelift-teaser/)
+
+### 2027 Kia Seltos Hybrid
+
+- Model/program: 2027 Kia Seltos Hybrid
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/kia/seltos-hybrid)
+
+### View Interior Photos of the 2027 Nissan Z NISMO Manual
+
+- Model/program: View Interior Photos of the 2027 Nissan Z NISMO Manual
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74426107/2027-nissan-nismo-z-manual-test-interior-gallery/)
+
+### View Exterior Photos of the 2027 Nissan Z NISMO Manual
+
+- Model/program: View Exterior Photos of the 2027 Nissan Z NISMO Manual
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74426172/2027-nissan-nismo-z-manual-test-exterior-gallery/)
+
+### 2027 Nissan Z NISMO Manual Tested: Can It Recapture Lost Youth?
+
+- Model/program: 2027 Nissan Z NISMO Manual Tested: Can It Recapture Lost Youth?
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74423326/2027-nissan-z-nismo-manual-test/)
+
+### 2027 Honda Accord Adds LX Hybrid, Lowering Hybrid Entry Price to $32K
+
+- Model/program: 2027 Honda Accord Adds LX Hybrid, Lowering Hybrid Entry Price to $32K
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74601091/2027-honda-accord-hybrid-pricing-details/)
 
 ### BMW Fined $23.7 Million Over X7 Roof Rails Built in China, Not Mexico
 

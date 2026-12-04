@@ -2,13 +2,173 @@
 
 ## Current positioning
 
-Generated internal notes from 2557 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2577 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Nissan Keeps Its 12-Year-Old Global Frontier Alive With A Major Facelift
+
+- Model/program: Nissan Keeps Its 12-Year-Old Global Frontier Alive With A Major Facelift
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335693/nissan-frontier-mexico/)
+
+### This One-Off Porsche 911 GT3 Pays Tribute To A Racing Icon
+
+- Model/program: This One-Off Porsche 911 GT3 Pays Tribute To A Racing Icon
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333397/porsche-911-gt3-gt1-tribute/)
+
+### Woman Warning Drivers Of Police By Flashing Lights Allegedly Forcefully Arrested
+
+- Model/program: Woman Warning Drivers Of Police By Flashing Lights Allegedly Forcefully Arrested
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335492/nc-woman-arrested-flashing-brights/)
+
+### This Wild Chevy Silverado Has More Power Than A Ford Raptor R
+
+- Model/program: This Wild Chevy Silverado Has More Power Than A Ford Raptor R
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334731/chevrolet-silverado-paxpower-jackal/)
+
+### Nissan Boss Declares Cost-Cutting Over With Focus Now On Growth
+
+- Model/program: Nissan Boss Declares Cost-Cutting Over With Focus Now On Growth
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335412/nissan-boss-cost-cutting/)
+
+### GTI-Powered VW Sedan From China Lands In North America, Just Not In The U.S.
+
+- Model/program: GTI-Powered VW Sedan From China Lands In North America, Just Not In The U.S.
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335368/mexico-vw-sedan/)
+
+### Just 3 Le Mans-Inspired BMW M2s Will Be Built, All For Japan
+
+- Model/program: Just 3 Le Mans-Inspired BMW M2s Will Be Built, All For Japan
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335356/bmw-m2-le-mans-japan-special/)
+
+### Defender Rally Is Returning To Dakar In January
+
+- Model/program: Defender Rally Is Returning To Dakar In January
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335337/defender-rally-2027-dakar/)
+
+### Hero Audi RS3 Driver Fights Off Road-Rage Bully Only To Watch His Hot Hatch Get Rammed Twice
+
+- Model/program: Hero Audi RS3 Driver Fights Off Road-Rage Bully Only To Watch His Hot Hatch Get Rammed Twice
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332524/audi-rs3-road-rage-fight-bully/)
+
+### Why Toyota Sees America's New Car Crisis As An Opportunity
+
+- Model/program: Why Toyota Sees America's New Car Crisis As An Opportunity
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335063/why-toyota-sees-new-car-crisis-as-opportunity/)
+
+### Hyundai's Santa Fe Is Getting A Tucson Makeover
+
+- Model/program: Hyundai's Santa Fe Is Getting A Tucson Makeover
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334948/hyunda-santa-fe-facelift-teaser/)
+
+### Dodge Recalls 15 Durangos For 'Incorrect Powertrain'
+
+- Model/program: Dodge Recalls 15 Durangos For 'Incorrect Powertrain'
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334557/durango-incorrect-powertrain-recall/)
+
+### Current BMW M2 Getting A Manual-Only CS Send-Off: Report
+
+- Model/program: Current BMW M2 Getting A Manual-Only CS Send-Off: Report
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334577/bmw-m2-cs-handschalter-report/)
+
+### Audi Q4 E-Tron Discontinued For 2027: Report
+
+- Model/program: Audi Q4 E-Tron Discontinued For 2027: Report
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334542/audi-q4-etron-discontinued-in-us/)
+
+### Ford, In Yet Another Recall, Bringing Back 704,000 Vehicles For Carbon Monoxide Risk
+
+- Model/program: Ford, In Yet Another Recall, Bringing Back 704,000 Vehicles For Carbon Monoxide Risk
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334528/ford-carbon-monoxide-recall/)
+
+### Stellantis Is Working On An All-New Generation Of Hemi V8: Report
+
+- Model/program: Stellantis Is Working On An All-New Generation Of Hemi V8: Report
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333223/stellantis-next-generation-hemi-v8/)
 
 ### Novitec's Ferrari 296 Speciale Has Real Gold Plating
 
@@ -129,6 +289,46 @@ Generated internal notes from 2557 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2333238/porsche-boxster-ev-design-sketch/)
+
+### McLaren McL 820 Arrives In 2027 With Two Variants And Twin-Turbo V6 Hybrid Power
+
+- Model/program: McLaren McL 820 Arrives In 2027 With Two Variants And Twin-Turbo V6 Hybrid Power
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334386/mclaren-mcl-820-confirmed-2027/)
+
+### Kia Wants Your Car To Clean Up Its Own Spills With A Robot Arm
+
+- Model/program: Kia Wants Your Car To Clean Up Its Own Spills With A Robot Arm
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332562/kia-robot-arm-cleaner-patent/)
+
+### Honda Alpha Debuts As Brand's First Made In India Electric Car And Will Be Sold In Europe
+
+- Model/program: Honda Alpha Debuts As Brand's First Made In India Electric Car And Will Be Sold In Europe
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334359/honda-alpha-india-debut/)
+
+### Just 3 BMW M Competition Cars Recalled Over Fire Risk
+
+- Model/program: Just 3 BMW M Competition Cars Recalled Over Fire Risk
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334231/three-bmw-m-competition-cars-recalled-fire-risk/)
 
 ### GTA 6 Users Are Bringing A Trailer To Restore Abandoned In-Game Classics
 
