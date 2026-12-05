@@ -2,13 +2,153 @@
 
 ## Current positioning
 
-Generated internal notes from 1924 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1938 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Revealed! Dodge’s Charger NASCAR Cup Car Has a Massive Fratzog Logo
+
+- Model/program: Revealed! Dodge’s Charger NASCAR Cup Car Has a Massive Fratzog Logo
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74616554/dodge-charger-nascar-cup-car-revealed/)
+
+### Tesla Cybercab Deliveries to Start This Month, but There’s Just One Detail Left Incomplete
+
+- Model/program: Tesla Cybercab Deliveries to Start This Month, but There’s Just One Detail Left Incomplete
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74615068/tesla-cybercab-delivery-software-issues/)
+
+### TVR Will Build the New Griffith at Lotus’ Sports Car Facility
+
+- Model/program: TVR Will Build the New Griffith at Lotus’ Sports Car Facility
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74615888/tvr-griffith-production-lotus-hethel-performance-hub/)
+
+### Mercedes Is Integrating Meta AI Glasses into Its New Cars and SUVs
+
+- Model/program: Mercedes Is Integrating Meta AI Glasses into Its New Cars and SUVs
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74615855/2027-mercedes-benz-meta-ai-glasses-integration/)
+
+### View Exterior Photos of the 2026 Fiat Topolino
+
+- Model/program: View Exterior Photos of the 2026 Fiat Topolino
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74579190/2026-fiat-topolino-drive-exterior-gallery/)
+
+### View Interior Photos of the 2026 Fiat Topolino
+
+- Model/program: View Interior Photos of the 2026 Fiat Topolino
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74579237/2026-fiat-topolino-drive-interior-gallery/)
+
+### 2026 Fiat Topolino: A Fun Car That Won’t Save the Company
+
+- Model/program: 2026 Fiat Topolino: A Fun Car That Won’t Save the Company
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74564956/2026-fiat-topolino-drive/)
+
+### Top-Rated Synthetic Oils for Protecting Your Car's Engine
+
+- Model/program: Top-Rated Synthetic Oils for Protecting Your Car's Engine
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/shopping-advice/g24400723/best-synthetic-motor-oil/)
+
+### Porsche Recalls 14K Panamera and 911 Models over Airbag Issue
+
+- Model/program: Porsche Recalls 14K Panamera and 911 Models over Airbag Issue
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74613052/porsche-panamera-911-airbag-recall/)
+
+### Ford Fathom Will Take BlueCruise Hands-Free Driving to the Next Level
+
+- Model/program: Ford Fathom Will Take BlueCruise Hands-Free Driving to the Next Level
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74614217/2028-ford-fathom-bluecruise-ai-development/)
+
+### Gift Guide: Best Car Camping Gift Ideas
+
+- Model/program: Gift Guide: Best Car Camping Gift Ideas
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/shopping-advice/a74531166/best-car-camping-outdoors-gifts/)
+
+### View Exterior Photos of the 2026 GMC Yukon XL Denali
+
+- Model/program: View Exterior Photos of the 2026 GMC Yukon XL Denali
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74592229/2026-gmc-yukon-xl-denali-reliability-maintenance-exterior-gallery/)
+
+### View Interior Photos of the 2026 GMC Yukon XL Denali
+
+- Model/program: View Interior Photos of the 2026 GMC Yukon XL Denali
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74592351/2026-gmc-yukon-xl-denali-reliability-maintenance-interior-gallery/)
+
+### Our Long-Term 2026 GMC Yukon XL Will Never Need Gas
+
+- Model/program: Our Long-Term 2026 GMC Yukon XL Will Never Need Gas
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74567140/2026-gmc-yukon-xl-denali-reliability-maintenance/)
 
 ### View Interior Photos of the 2027 Nissan Rogue
 

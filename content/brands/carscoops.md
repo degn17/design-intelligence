@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 2577 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2589 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -19,6 +19,126 @@ Generated internal notes from 2577 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2335693/nissan-frontier-mexico/)
+
+### Rolls-Royce Will Start Using Ancient Chinese Paper In Its Cars
+
+- Model/program: Rolls-Royce Will Start Using Ancient Chinese Paper In Its Cars
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334960/rolls-royce-chinese-paper/)
+
+### Faulty Replacement Parts Trigger Fuel Leak Recall For 20-Year-Old Honda S2000s
+
+- Model/program: Faulty Replacement Parts Trigger Fuel Leak Recall For 20-Year-Old Honda S2000s
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333779/honda-s2000-recall-fuel-leak/)
+
+### Honda Accord Gains Value-Minded LX Hybrid Trim Starting Under $32,300
+
+- Model/program: Honda Accord Gains Value-Minded LX Hybrid Trim Starting Under $32,300
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2336471/honda-accord-value-lx-hybrid/)
+
+### BMW's New Baby Racer Is The Best Use Of The Neue Klasse Design Yet
+
+- Model/program: BMW's New Baby Racer Is The Best Use Of The Neue Klasse Design Yet
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2333645/bmw-baby-racer-v/)
+
+### Gordon Murray's Next Car Will Have An All-New Engine
+
+- Model/program: Gordon Murray's Next Car Will Have An All-New Engine
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2336221/gordan-murray-automotive-plans/)
+
+### Musk Says Passengers Do 'Unspeakable Things' In Tesla Cybercabs
+
+- Model/program: Musk Says Passengers Do 'Unspeakable Things' In Tesla Cybercabs
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2336154/tesla-cybercab-passengers-do-unspeakable-things/)
+
+### Mitsubishi Slaps A Giant Screen Into Its 11-Year-Old Pajero Sport And Calls It A Day
+
+- Model/program: Mitsubishi Slaps A Giant Screen Into Its 11-Year-Old Pajero Sport And Calls It A Day
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335921/2027-mitsubishi-pajero-sport-update-new-screen/)
+
+### Musk Doesn't Know If Original $250k Roadster Deposits Include Thrusters, Pitches Autonomous Camper
+
+- Model/program: Musk Doesn't Know If Original $250k Roadster Deposits Include Thrusters, Pitches Autonomous Camper
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335883/roadster-2-deposits-maybe-thrusters/)
+
+### California Judge Sides With Claims Of Discrimination At Tesla Factory: Report
+
+- Model/program: California Judge Sides With Claims Of Discrimination At Tesla Factory: Report
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335847/judge-sides-with-tesla-factory-discrimination-claims/)
+
+### 2027 Kia Seltos Hybrid Starts Under $30,000, Rated At 43 MPG
+
+- Model/program: 2027 Kia Seltos Hybrid Starts Under $30,000, Rated At 43 MPG
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335813/2027-kia-seltos-hybrid-pricing/)
+
+### Japan Finally Gets A Turbocharged Subaru Crosstrek, But It's Not Coming To The U.S.
+
+- Model/program: Japan Finally Gets A Turbocharged Subaru Crosstrek, But It's Not Coming To The U.S.
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335807/japan-turbo-subaru-crosstrek/)
+
+### Hyundai's BOF Hiring Spree Reveals New Details Of Upcoming Truck And SUV
+
+- Model/program: Hyundai's BOF Hiring Spree Reveals New Details Of Upcoming Truck And SUV
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335786/hyundai-new-off-road-truck-suv-job-listings/)
 
 ### This One-Off Porsche 911 GT3 Pays Tribute To A Racing Icon
 
