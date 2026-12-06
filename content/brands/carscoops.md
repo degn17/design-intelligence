@@ -2,13 +2,113 @@
 
 ## Current positioning
 
-Generated internal notes from 2589 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2599 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### 600 Miles In Ram's TRX Revealed What The First Drive Couldn't
+
+- Model/program: 600 Miles In Ram's TRX Revealed What The First Drive Couldn't
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335787/2027-ram-trx-review/)
+
+### Low Gear In An Automatic Car: When You Actually Need It
+
+- Model/program: Low Gear In An Automatic Car: When You Actually Need It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331704/how-and-when-to-use-low-gear-automatic-car/)
+
+### V6 Vs. Turbo 4-Cylinder: Which Engine Makes More Sense For Reliability?
+
+- Model/program: V6 Vs. Turbo 4-Cylinder: Which Engine Makes More Sense For Reliability?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331223/v6-vs-turbocharged-four-cylinder-engine-reliability/)
+
+### 5.7L Hemi Reliability: Avoid These Years
+
+- Model/program: 5.7L Hemi Reliability: Avoid These Years
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2331206/5-7-dodge-hemi-v8-engine-problematic-years/)
+
+### 5 Of The Coolest Cars To Use GM's 350 V8
+
+- Model/program: 5 Of The Coolest Cars To Use GM's 350 V8
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330926/coolest-cars-gm-350-v8/)
+
+### Jason's Vapid Ganado In GTA 6 Gets Terrible MPGs
+
+- Model/program: Jason's Vapid Ganado In GTA 6 Gets Terrible MPGs
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2336391/gta-6-jason-vapid-ganado-mpgs/)
+
+### The Mazda MX-5 And Fiat 124 Shared A Platform, So Why Don't They Have The Same Engine?
+
+- Model/program: The Mazda MX-5 And Fiat 124 Shared A Platform, So Why Don't They Have The Same Engine?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330675/mazda-mx-5-vs-fiat-124-spider-engines-differences/)
+
+### Why Yellow Borders Around Traffic Lights Make Them Safer
+
+- Model/program: Why Yellow Borders Around Traffic Lights Make Them Safer
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330671/why-yellow-traffic-light-borders-increase-safety/)
+
+### Why BMW Still Makes Room For Inline-6 Engines
+
+- Model/program: Why BMW Still Makes Room For Inline-6 Engines
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2330666/why-bmw-still-uses-inline-six-engine/)
+
+### Dodge Returns To NASCAR Series With 2027 Charger SRT
+
+- Model/program: Dodge Returns To NASCAR Series With 2027 Charger SRT
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2336915/2027-dodge-charger-srt-nascar-cup-car/)
 
 ### Nissan Keeps Its 12-Year-Old Global Frontier Alive With A Major Facelift
 

@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 1938 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1943 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -19,6 +19,56 @@ Generated internal notes from 1938 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/news/a74616554/dodge-charger-nascar-cup-car-revealed/)
+
+### Supercharged. Mid-Engined. Minivan? This Toyota Previa Is All That
+
+- Model/program: Supercharged. Mid-Engined. Minivan? This Toyota Previa Is All That
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74601968/1997-toyota-previa-bring-a-trailer-auction/)
+
+### View Photos of the 1982 Compact Car Comparison Test
+
+- Model/program: View Photos of the 1982 Compact Car Comparison Test
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74534520/1982-chevrolet-dodge-honda-nissan-volkswagen-compact-car-comparison-test-gallery/)
+
+### Volvo's Newest Semi Truck Might Be the World’s Biggest RC Car
+
+- Model/program: Volvo's Newest Semi Truck Might Be the World’s Biggest RC Car
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74616422/volvo-semi-truck-remote-control-details/)
+
+### This Tracking Device Gives New Meaning to Armchair Coaching in Performance Driving
+
+- Model/program: This Tracking Device Gives New Meaning to Armchair Coaching in Performance Driving
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74603389/tracking-device-performance-driving/)
+
+### 1982 $10K Compact Car Comparison Test
+
+- Model/program: 1982 $10K Compact Car Comparison Test
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74477245/1982-chevrolet-dodge-honda-nissan-volkswagen-compact-car-comparison-test/)
 
 ### Tesla Cybercab Deliveries to Start This Month, but There’s Just One Detail Left Incomplete
 
