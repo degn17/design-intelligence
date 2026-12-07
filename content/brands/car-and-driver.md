@@ -2,13 +2,43 @@
 
 ## Current positioning
 
-Generated internal notes from 1943 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1946 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### We Meet Stellantis’s Materials Maven
+
+- Model/program: We Meet Stellantis’s Materials Maven
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74578049/stellantis-cars-color-materials-lashirl-turner/)
+
+### This K.I.T.T.-Style Pontiac Trans Am Is Ready for Some Knight Riding
+
+- Model/program: This K.I.T.T.-Style Pontiac Trans Am Is Ready for Some Knight Riding
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74614044/1985-pontiac-firebird-kitt-tribute-bring-a-trailer-auction/)
+
+### Steve McQueen’s Porsche 917K from ‘Le Mans’ Is Heading to Auction
+
+- Model/program: Steve McQueen’s Porsche 917K from ‘Le Mans’ Is Heading to Auction
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74616485/porsche-917k-steve-mcqueen-movie-car-auction/)
 
 ### Revealed! Dodge’s Charger NASCAR Cup Car Has a Massive Fratzog Logo
 

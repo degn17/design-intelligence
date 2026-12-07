@@ -2,13 +2,123 @@
 
 ## Current positioning
 
-Generated internal notes from 2599 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2610 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### MG Introducing A Hybrid Tiguan-Sized SUV In 2028 And We Spied It
+
+- Model/program: MG Introducing A Hybrid Tiguan-Sized SUV In 2028 And We Spied It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337437/mg-hybrid-suv-scoop/)
+
+### Next-Gen Nissan Skyline Sedan Makes Surprise Appearance With GT-R Taillights
+
+- Model/program: Next-Gen Nissan Skyline Sedan Makes Surprise Appearance With GT-R Taillights
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337385/nissan-skyline-prototype/)
+
+### These Bentley Continental GTs Celebrate A Legendary Spanish Architect
+
+- Model/program: These Bentley Continental GTs Celebrate A Legendary Spanish Architect
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335817/bentley-continental-gt-barcelona/)
+
+### AMC Wasn't Part Of The Big Three, But It Made One Of The Most Memorable Pony Cars
+
+- Model/program: AMC Wasn't Part Of The Big Three, But It Made One Of The Most Memorable Pony Cars
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332916/amc-javelin-non-big-three-pony-car-history/)
+
+### Subaru BRZ Manual Vs Automatic: Here's What You're Giving Up With Each
+
+- Model/program: Subaru BRZ Manual Vs Automatic: Here's What You're Giving Up With Each
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332688/subaru-brz-manual-vs-automatic-pros-cons/)
+
+### What Is A Vortec Engine? GM's Name Explained
+
+- Model/program: What Is A Vortec Engine? GM's Name Explained
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332347/what-is-vortech-engine-gm/)
+
+### Why Are Some Plymouth Barracudas Called 'Cudas?
+
+- Model/program: Why Are Some Plymouth Barracudas Called 'Cudas?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332208/plymouth-barracuda-vs-cuda-name/)
+
+### Hyundai's Staria Looks Like A Spaceship And Drives Like An SUV
+
+- Model/program: Hyundai's Staria Looks Like A Spaceship And Drives Like An SUV
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2335791/2027-hyundai-staria-review/)
+
+### Even Sealed Transmissions With 'Lifetime Fluid' Need A Flush Under Certain Circumstances
+
+- Model/program: Even Sealed Transmissions With 'Lifetime Fluid' Need A Flush Under Certain Circumstances
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332185/sealed-transmissions-lifetime-fluid-flush-circumstances/)
+
+### Why Direct Injection Engines Get Carbon Deposits And What You Can Do About It
+
+- Model/program: Why Direct Injection Engines Get Carbon Deposits And What You Can Do About It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332174/direct-injection-engine-cleaning-and-prevention/)
+
+### Why It's So Hard To Get A Rental Car To Take On Alaska's Dalton Highway
+
+- Model/program: Why It's So Hard To Get A Rental Car To Take On Alaska's Dalton Highway
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2332064/why-rental-car-companies-dont-like-alaska-dalton-highway/)
 
 ### 600 Miles In Ram's TRX Revealed What The First Drive Couldn't
 
