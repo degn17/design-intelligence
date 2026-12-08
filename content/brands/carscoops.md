@@ -2,13 +2,43 @@
 
 ## Current positioning
 
-Generated internal notes from 2610 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2625 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### China's Other Defender Lookalike Is A 449 HP SUV With A Very Awkward Name
+
+- Model/program: China's Other Defender Lookalike Is A 449 HP SUV With A Very Awkward Name
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338532/chery-icaur-v27-defender-lookalike-europe-launch/)
+
+### Maserati Teases Mystery Sports Car Ahead Of Crucial Reset
+
+- Model/program: Maserati Teases Mystery Sports Car Ahead Of Crucial Reset
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338993/maserati-day-teaser/)
+
+### Europe's New Hyundai i20 Will Still Be A Hatch, Unlike Brazil's Model
+
+- Model/program: Europe's New Hyundai i20 Will Still Be A Hatch, Unlike Brazil's Model
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338916/hyundai-i20-scoop-europe/)
 
 ### MG Introducing A Hybrid Tiguan-Sized SUV In 2028 And We Spied It
 
@@ -19,6 +49,126 @@ Generated internal notes from 2610 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2337437/mg-hybrid-suv-scoop/)
+
+### Beverly Hills Cops Just Got A Ferrari Purosangue
+
+- Model/program: Beverly Hills Cops Just Got A Ferrari Purosangue
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2336659/beverly-hills-police-ferrari-purosangue/)
+
+### This 2006 TVR Sagaris Has Covered Just 158 Miles And Looks Hotter Than Almost Any New Car
+
+- Model/program: This 2006 TVR Sagaris Has Covered Just 158 Miles And Looks Hotter Than Almost Any New Car
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338811/tvr-sgaris-158-miles/)
+
+### Michael Schumacher Used To Own This Porsche Carrera GT, And Now You Could
+
+- Model/program: Michael Schumacher Used To Own This Porsche Carrera GT, And Now You Could
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338706/michael-schumacher-porsche-carrera-gt/)
+
+### This One-Off Range Rover Is Built Around A Ruby From Mozambique
+
+- Model/program: This One-Off Range Rover Is Built Around A Ruby From Mozambique
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338638/range-rover-ruby-special-edition/)
+
+### Watch A Koenigsegg Regera Go Off-Roading And Get Cut Up In Insane Abuse
+
+- Model/program: Watch A Koenigsegg Regera Go Off-Roading And Get Cut Up In Insane Abuse
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334024/koenigsegg-regera-abused-whistlindiesel/)
+
+### Nissan's NX7 Costs Less Than $20,000 And Has More Than 1,000 Miles Of Range
+
+- Model/program: Nissan's NX7 Costs Less Than $20,000 And Has More Than 1,000 Miles Of Range
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338593/nissan-nx7-china/)
+
+### Brazilian Fiat Fastback Bombs Crash Test With Zero Stars, Stellantis Says It's Safe Anyway
+
+- Model/program: Brazilian Fiat Fastback Bombs Crash Test With Zero Stars, Stellantis Says It's Safe Anyway
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338517/fiat-fastback-zero-stars-brazil/)
+
+### Electric Toyota Hilux Just Found Its Biggest And Toughest Customer Yet
+
+- Model/program: Electric Toyota Hilux Just Found Its Biggest And Toughest Customer Yet
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2334998/toyota-hilux-bev-mining-company-order/)
+
+### Right Now, There Are 3 Completely Different Nissan Rogues You Can Buy In The U.S.
+
+- Model/program: Right Now, There Are 3 Completely Different Nissan Rogues You Can Buy In The U.S.
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338370/three-different-rogues-for-sale-right-now/)
+
+### Dodge Durango On 2011 Platform Gets 2021 Pricing For 2027
+
+- Model/program: Dodge Durango On 2011 Platform Gets 2021 Pricing For 2027
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338174/2027-dodge-durango-v6-returns/)
+
+### This R33 Nissan GT-R Is Historic For Two Reasons
+
+- Model/program: This R33 Nissan GT-R Is Historic For Two Reasons
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338088/1995-nissan-gt-r-v-spec-motorex-bring-a-trailer/)
+
+### Toyota Just Made Its Cheapest 4Runner Harder To Pass Up, But Also More Expensive
+
+- Model/program: Toyota Just Made Its Cheapest 4Runner Harder To Pass Up, But Also More Expensive
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338012/toyota-cheapest-4runner-more-expensive/)
 
 ### Next-Gen Nissan Skyline Sedan Makes Surprise Appearance With GT-R Taillights
 

@@ -2,13 +2,113 @@
 
 ## Current positioning
 
-Generated internal notes from 1946 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1956 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Ford Recalls 56K Explorer Cop Cars and Transit Vans over Cracked Connecting Rods
+
+- Model/program: Ford Recalls 56K Explorer Cop Cars and Transit Vans over Cracked Connecting Rods
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74634121/ford-explorer-police-interceptor-transit-fractured-connecting-rods-recall/)
+
+### View Photos of the 1998 Nissan Altima SE
+
+- Model/program: View Photos of the 1998 Nissan Altima SE
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74602886/1998-nissan-altima-se-archive-test-gallery/)
+
+### Test: 1998 Nissan Altima SE Stands Tall but Doesn’t Stand Out
+
+- Model/program: Test: 1998 Nissan Altima SE Stands Tall but Doesn’t Stand Out
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74632591/1998-nissan-altima-se-archive-test/)
+
+### The V-6 Dodge Durango Is Back for 2027, and the Base Price Is a Bargain
+
+- Model/program: The V-6 Dodge Durango Is Back for 2027, and the Base Price Is a Bargain
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74631456/2027-dodge-durango-v6-returns-price/)
+
+### Honda Reportedly Taps ‘Ace Developer’ as Its Next CEO
+
+- Model/program: Honda Reportedly Taps ‘Ace Developer’ as Its Next CEO
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74630944/honda-new-ceo-mahito-shikama-report/)
+
+### Camo’d Next-Gen Nissan Skyline Prototype Teased at NISMO Fest
+
+- Model/program: Camo’d Next-Gen Nissan Skyline Prototype Teased at NISMO Fest
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74629663/nissan-skyline-sedan-prototype-teased/)
+
+### View Interior Photos of the 2027 Lexus GX550 Overtrail
+
+- Model/program: View Interior Photos of the 2027 Lexus GX550 Overtrail
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74614446/2027-lexus-gx550-overtrail-interior-gallery/)
+
+### View Exterior Photos of the 2027 Lexus GX550 Overtrail
+
+- Model/program: View Exterior Photos of the 2027 Lexus GX550 Overtrail
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74614445/2027-lexus-gx550-overtrail-exterior-gallery/)
+
+### 2027 Honda CR-V Hybrid
+
+- Model/program: 2027 Honda CR-V Hybrid
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/honda/cr-v-hybrid)
+
+### Comparison Test: Audi SQ5 vs. BMW X3 vs. Genesis GV70 vs. Mercedes-AMG GLC
+
+- Model/program: Comparison Test: Audi SQ5 vs. BMW X3 vs. Genesis GV70 vs. Mercedes-AMG GLC
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/comparison-test/a74336841/2026-audi-sq5-bmw-x3-genesis-gv70-mercedes-amg-glc-compact-suv-compariston-test/)
 
 ### We Meet Stellantis’s Materials Maven
 
