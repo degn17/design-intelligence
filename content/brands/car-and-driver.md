@@ -2,13 +2,153 @@
 
 ## Current positioning
 
-Generated internal notes from 1956 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1970 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Hyundai Shows Refreshed 2028 Santa Fe with a Completely Different Rear End
+
+- Model/program: Hyundai Shows Refreshed 2028 Santa Fe with a Completely Different Rear End
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74645203/2028-hyundai-santa-fe-revealed/)
+
+### 2028 Mercedes-AMG C53 EV Packs as Much Power as the Last C63
+
+- Model/program: 2028 Mercedes-AMG C53 EV Packs as Much Power as the Last C63
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74643693/2028-mercedes-amg-c53-ev-revealed/)
+
+### View Interior Photos of the 2028 Mercedes-AMG C53 EV
+
+- Model/program: View Interior Photos of the 2028 Mercedes-AMG C53 EV
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74642314/2028-mercedes-amg-c53-ev-revealed-interior-gallery/)
+
+### View Exterior Photos of the 2028 Mercedes-AMG C53 EV
+
+- Model/program: View Exterior Photos of the 2028 Mercedes-AMG C53 EV
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74642308/2028-mercedes-amg-c53-ev-revealed-exterior-gallery/)
+
+### 2028 Mercedes-AMG C53 EV
+
+- Model/program: 2028 Mercedes-AMG C53 EV
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/mercedes-amg/c53-ev-2028)
+
+### 2027 Mazda CX-50 Hybrid Gains More Power for a Price
+
+- Model/program: 2027 Mazda CX-50 Hybrid Gains More Power for a Price
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74642739/2027-mazda-cx-50-hybrid-pricing/)
+
+### Rolls-Royce Spectre Airspeed Pays Homage to a Record-Setting Flight
+
+- Model/program: Rolls-Royce Spectre Airspeed Pays Homage to a Record-Setting Flight
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74642884/rolls-royce-spectre-black-badge-airspeed-revealed/)
+
+### Tested: 2026 Kia K5 Is a Dapper Underdog
+
+- Model/program: Tested: 2026 Kia K5 Is a Dapper Underdog
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74629320/2026-kia-k5-gt-line-test/)
+
+### View Exterior Photos of the 2026 Kia K5 GT-Line
+
+- Model/program: View Exterior Photos of the 2026 Kia K5 GT-Line
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74589694/2026-kia-k5-gt-line-test-exterior-gallery/)
+
+### View Interior Photos of the 2026 Kia K5 GT-Line
+
+- Model/program: View Interior Photos of the 2026 Kia K5 GT-Line
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74589759/2026-kia-k5-gt-line-test-interior-gallery/)
+
+### Maserati Teases New Design Language Ahead of December 10 Reveal
+
+- Model/program: Maserati Teases New Design Language Ahead of December 10 Reveal
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74640595/maserati-new-design-language-concept-teaser/)
+
+### The HWA Hammer Won’t Be Your Grandpappy’s AMG Hammer
+
+- Model/program: The HWA Hammer Won’t Be Your Grandpappy’s AMG Hammer
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74632987/hwa-hammer-design-sketches/)
+
+### Here’s What You Should Keep in Your Car’s Winter Survival Kit
+
+- Model/program: Here’s What You Should Keep in Your Car’s Winter Survival Kit
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/shopping-advice/g42355954/car-winter-survival-kit-items/)
+
+### 2028 Lucid Cosmos and Lucid Earth Confirmed, Along with Two Other Models Yet to Be Named
+
+- Model/program: 2028 Lucid Cosmos and Lucid Earth Confirmed, Along with Two Other Models Yet to Be Named
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74632781/2028-lucid-cosmos-and-earth-confirmed/)
 
 ### Ford Recalls 56K Explorer Cop Cars and Transit Vans over Cracked Connecting Rods
 

@@ -2,13 +2,33 @@
 
 ## Current positioning
 
-Generated internal notes from 2625 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2639 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Lucid Gravity Sets New Guinness Record Covering 623 Miles On A Single Charge
+
+- Model/program: Lucid Gravity Sets New Guinness Record Covering 623 Miles On A Single Charge
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338725/lucid-gravity-ev-range-guinness-record/)
+
+### 2028 Hyundai Santa Fe Ditches Its Weirdest Design Quirk And Adds More Tech
+
+- Model/program: 2028 Hyundai Santa Fe Ditches Its Weirdest Design Quirk And Adds More Tech
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340448/hyundai-santa-fe-facelift/)
 
 ### China's Other Defender Lookalike Is A 449 HP SUV With A Very Awkward Name
 
@@ -39,6 +59,126 @@ Generated internal notes from 2625 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2338916/hyundai-i20-scoop-europe/)
+
+### Most Owners Won't Drive Their Boxster EV In The Winter, But Porsche Still Tests For It
+
+- Model/program: Most Owners Won't Drive Their Boxster EV In The Winter, But Porsche Still Tests For It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340340/electric-porsche-718-boxster-spy-shots-interior-charging/)
+
+### This Automatic R34 Nissan Skyline Has Three Pedals And Might Be Rarer Than A Z-Tune
+
+- Model/program: This Automatic R34 Nissan Skyline Has Three Pedals And Might Be Rarer Than A Z-Tune
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2336901/automatic-r34-nissan-skyline-three-pedals-rare/)
+
+### This Company Turned The Old Toyota Fortuner Into A New Hilux SUV
+
+- Model/program: This Company Turned The Old Toyota Fortuner Into A New Hilux SUV
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2336833/toyota-fortuner-kit-hilux-suv/)
+
+### ProCharger Can Turn Your Ford F-150 Into An 805 HP Beast For Less Than $10k
+
+- Model/program: ProCharger Can Turn Your Ford F-150 Into An 805 HP Beast For Less Than $10k
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340155/ford-f150-procharger-supercharger/)
+
+### Lucid's $50,000 Tesla Fighters Are Taking Shape, Debut First Half Of 2027
+
+- Model/program: Lucid's $50,000 Tesla Fighters Are Taking Shape, Debut First Half Of 2027
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339858/lucid-cosmo-earth-50000-tesla-rival-details/)
+
+### This Ford F-250 Super Duty Is Actually A Ranger And It Also Comes In SUV Flavor
+
+- Model/program: This Ford F-250 Super Duty Is Actually A Ranger And It Also Comes In SUV Flavor
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2336796/ford-f250-super-duty-actually-ranger-suv-thailand/)
+
+### The First JAS Tensei Is The Perfect All-Carbon Fiber Acura NSX Tribute
+
+- Model/program: The First JAS Tensei Is The Perfect All-Carbon Fiber Acura NSX Tribute
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339758/jas-tensei-honda-nsx-tribute/)
+
+### Limited Edition Rolls-Royce Spectre Commemorating 1,000 MPH Airspeed Record Is Plane Extravagant
+
+- Model/program: Limited Edition Rolls-Royce Spectre Commemorating 1,000 MPH Airspeed Record Is Plane Extravagant
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339700/rolls-royce-spectre-airspeed-limited-edition/)
+
+### Finally, Audi Approves U.S. Plant In Georgia
+
+- Model/program: Finally, Audi Approves U.S. Plant In Georgia
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339676/audi-approves-us-plant/)
+
+### LG Cyberattack Shut Down The Battery Factories Supplying GM, Tesla, And Hyundai
+
+- Model/program: LG Cyberattack Shut Down The Battery Factories Supplying GM, Tesla, And Hyundai
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339440/lg-cyberattack-shuts-down-battery-factories/)
+
+### Mk9 VW Golf Sticks With Gas Power, May Get 335 HP GTI, Report Says
+
+- Model/program: Mk9 VW Golf Sticks With Gas Power, May Get 335 HP GTI, Report Says
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339243/vw-golf-mk9-gas-engines-china-tech/)
+
+### The 5 Best Dodge NASCAR Cup Series Race Cars Of All Time
+
+- Model/program: The 5 Best Dodge NASCAR Cup Series Race Cars Of All Time
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339070/best-dodge-nascar-cup-series-race-cars/)
 
 ### MG Introducing A Hybrid Tiguan-Sized SUV In 2028 And We Spied It
 
