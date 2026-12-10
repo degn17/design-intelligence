@@ -8,7 +8,7 @@
 - Published: 2026-12-08
 - Data status: Real · RSS
 - Collection method: rss
-- Source: [Car and Driver](https://www.caranddriver.com/mercedes-amg/c53-ev-2028)
+- Source: [Car and Driver](https://www.caranddriver.com/mercedes-amg/c53-ev)
 - Image URL: https://hips.hearstapps.com/hmg-prod/images/c132f97f-76f9-4950-9385-1527a18b2a8b.jpg
 
 ### Summary
@@ -37,4 +37,4 @@ Review the linked public source before adding design interpretation or publishin
 
 ## Source attribution
 
-This card is generated from a **Real · RSS** record and must retain attribution to [Car and Driver](https://www.caranddriver.com/mercedes-amg/c53-ev-2028). RSS-collected records contain feed metadata only and require editorial review before design claims are added.
+This card is generated from a **Real · RSS** record and must retain attribution to [Car and Driver](https://www.caranddriver.com/mercedes-amg/c53-ev). RSS-collected records contain feed metadata only and require editorial review before design claims are added.

@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 1970 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1985 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -19,6 +19,146 @@ Generated internal notes from 1970 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/news/a74645203/2028-hyundai-santa-fe-revealed/)
+
+### Porsche Exec Says the Brand Isn’t Getting Rid of Entry-Level Models
+
+- Model/program: Porsche Exec Says the Brand Isn’t Getting Rid of Entry-Level Models
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74654811/porsche-keeping-entry-level-cars/)
+
+### View Interior Photos of the 2027 Lucid Gravity GT-S
+
+- Model/program: View Interior Photos of the 2027 Lucid Gravity GT-S
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74631855/2027-lucid-gravity-gt-s-drive-interior-gallery/)
+
+### View Exterior Photos of the 2027 Lucid Gravity GT-S
+
+- Model/program: View Exterior Photos of the 2027 Lucid Gravity GT-S
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74631626/2027-lucid-gravity-gt-s-drive-exterior-gallery/)
+
+### Driven: The 2027 Lucid Gravity GT-S Dreams Big
+
+- Model/program: Driven: The 2027 Lucid Gravity GT-S Dreams Big
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74639520/2027-lucid-gravity-gt-s-drive/)
+
+### Porsche N.A. Chief Timo Resch Talks About the Brand’s Future
+
+- Model/program: Porsche N.A. Chief Timo Resch Talks About the Brand’s Future
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74565001/porsche-timo-resch-interview/)
+
+### Dodge’s Charger EV Leads the List of Leftover 2025 Inventory
+
+- Model/program: Dodge’s Charger EV Leads the List of Leftover 2025 Inventory
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74654615/2025-model-year-cars-most-remaining-inventory/)
+
+### BMW Reveals a Secret One-Off M5 Touring Prototype from the ’90s
+
+- Model/program: BMW Reveals a Secret One-Off M5 Touring Prototype from the ’90s
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74654571/bmw-m5-touring-e39-prototype-revealed/)
+
+### 2028 Hyundai Santa Fe
+
+- Model/program: 2028 Hyundai Santa Fe
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/hyundai/santa-fe-2028)
+
+### Drift Star ‘Mad Mike’ Helped Turn an Old F1 Race Car into a Drift Car
+
+- Model/program: Drift Star ‘Mad Mike’ Helped Turn an Old F1 Race Car into a Drift Car
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74652152/red-bull-old-f1-race-car-turned-drift-car/)
+
+### Chevy’s New Corvette Z06 GT3.R Evo Is Built to Battle Titans
+
+- Model/program: Chevy’s New Corvette Z06 GT3.R Evo Is Built to Battle Titans
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74640860/chevy-corvette-z06-gt3r-evo-race-car-details/)
+
+### View Interior Photos of the 2027 GMC Sierra 1500
+
+- Model/program: View Interior Photos of the 2027 GMC Sierra 1500
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74640177/2027-gmc-sierra-1500-test-interior-gallery/)
+
+### View Exterior Photos of the 2027 GMC Sierra 1500
+
+- Model/program: View Exterior Photos of the 2027 GMC Sierra 1500
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74640184/2027-gmc-sierra-1500-test-exterior-gallery/)
+
+### Tested: 2027 GMC Sierra 1500 Is a Rhinestone Cowboy’s Corvette
+
+- Model/program: Tested: 2027 GMC Sierra 1500 Is a Rhinestone Cowboy’s Corvette
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74630456/2027-gmc-sierra-1500-test/)
+
+### Rivian Announces Point to Point Hands-Free Navigation Starting This Month
+
+- Model/program: Rivian Announces Point to Point Hands-Free Navigation Starting This Month
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74645082/rivian-point-to-point-hands-free-navigation-details/)
 
 ### 2028 Mercedes-AMG C53 EV Packs as Much Power as the Last C63
 
@@ -149,6 +289,16 @@ Generated internal notes from 1970 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/news/a74632781/2028-lucid-cosmos-and-earth-confirmed/)
+
+### 2028 Mercedes-AMG C53 EV
+
+- Model/program: 2028 Mercedes-AMG C53 EV
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/mercedes-amg/c53-ev)
 
 ### Ford Recalls 56K Explorer Cop Cars and Transit Vans over Cracked Connecting Rods
 

@@ -2,13 +2,43 @@
 
 ## Current positioning
 
-Generated internal notes from 2639 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2658 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### The Bugatti Tourbillon Will Get A High-Priced Grand Sport Version: Report
+
+- Model/program: The Bugatti Tourbillon Will Get A High-Priced Grand Sport Version: Report
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341863/bugatti-tourbillion-grand-sport-report/)
+
+### Mercedes E-Class Electric Faces The Cold As Europe's EV Market Heats Up
+
+- Model/program: Mercedes E-Class Electric Faces The Cold As Europe's EV Market Heats Up
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341814/mercedes-eclass-electric-prototype-spy-shots-sweden/)
+
+### Here's Maserati's New Grille-Less Gullwing Sports Car Before You're Meant To See It
+
+- Model/program: Here's Maserati's New Grille-Less Gullwing Sports Car Before You're Meant To See It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341769/maserati-concept-leak/)
 
 ### Lucid Gravity Sets New Guinness Record Covering 623 Miles On A Single Charge
 
@@ -29,6 +59,166 @@ Generated internal notes from 2639 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2340448/hyundai-santa-fe-facelift/)
+
+### Honda Slaps Forged Carbon Stickers On Its Small SUV For Thailand
+
+- Model/program: Honda Slaps Forged Carbon Stickers On Its Small SUV For Thailand
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339394/2027-honda-hrv-thailand-updates/)
+
+### Two Airbags Went Boom, And Now Porsche Is Recalling Over 14,000 Cars
+
+- Model/program: Two Airbags Went Boom, And Now Porsche Is Recalling Over 14,000 Cars
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341622/porsche-panamera-911-airbag-recall/)
+
+### Flock Cuts 28 Percent Of Its Staff While Promising Stronger Safeguards
+
+- Model/program: Flock Cuts 28 Percent Of Its Staff While Promising Stronger Safeguards
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341582/flock-cut-staff-stronger-safeguards/)
+
+### Singer Has Just Crafted A One-Off 911 Inspired By Jasmines
+
+- Model/program: Singer Has Just Crafted A One-Off 911 Inspired By Jasmines
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341483/singer-porsche-911-jasmine/)
+
+### Alpine Is Benchmarking Its Electric A110 Against An Italian V8 Supercar
+
+- Model/program: Alpine Is Benchmarking Its Electric A110 Against An Italian V8 Supercar
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338791/alpine-a110-ev-benchmark-ferrari/)
+
+### Hellcat Running From Police Ran Out Of Lives
+
+- Model/program: Hellcat Running From Police Ran Out Of Lives
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341466/crashed-hellcat-high-speed-chase/)
+
+### Automakers Met Their Automatic-Braking Pledge, But The Fine Print Matters
+
+- Model/program: Automakers Met Their Automatic-Braking Pledge, But The Fine Print Matters
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341330/iihs-automatic-braking-pledge-fine-print/)
+
+### Suzuki's Tiny Kei Van Gets A Jimny-Inspired Makeover
+
+- Model/program: Suzuki's Tiny Kei Van Gets A Jimny-Inspired Makeover
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338844/suzuki-every-kei-van-jimny-makeover-spiegel/)
+
+### AI Data Centers Spark A Chip Squeeze That Will Hike Car Prices: Report
+
+- Model/program: AI Data Centers Spark A Chip Squeeze That Will Hike Car Prices: Report
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341194/ai-data-centers-increase-new-car-prices/)
+
+### This Classic Chevy Police Car Is Really An Undercover Crown Vic
+
+- Model/program: This Classic Chevy Police Car Is Really An Undercover Crown Vic
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340976/1963-chevy-impala-police-car-restomod-auction/)
+
+### Dash To All Your Holiday Parties In This Literal One-Horse Open Sleigh
+
+- Model/program: Dash To All Your Holiday Parties In This Literal One-Horse Open Sleigh
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340914/one-horse-open-sleigh-bat/)
+
+### Rivian Debuts D2 Robotaxi Based On R2 SUV, Also Point-To-Point Hands-Free
+
+- Model/program: Rivian Debuts D2 Robotaxi Based On R2 SUV, Also Point-To-Point Hands-Free
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340872/rivian-r2-d2-point-to-point-robotaxi/)
+
+### Vanity Plate Keeps Getting Michigan Woman Pulled Over For Flock False Flag
+
+- Model/program: Vanity Plate Keeps Getting Michigan Woman Pulled Over For Flock False Flag
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340857/vanity-plate-michigan-pulled-over-flock/)
+
+### NHTSA Has Closed Its Case Into Unintended Acceleration Claims In New Teslas
+
+- Model/program: NHTSA Has Closed Its Case Into Unintended Acceleration Claims In New Teslas
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340765/tesla-nhtsa-unintended-acceleration/)
+
+### Mercedes-AMG C53 Electric Brings C63-Matching Power And Fake Engine Noise
+
+- Model/program: Mercedes-AMG C53 Electric Brings C63-Matching Power And Fake Engine Noise
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340688/mercedes-amg-c53-electric-debut/)
+
+### This Baby Audi R8 Is The Porsche Boxster's Secret Brother
+
+- Model/program: This Baby Audi R8 Is The Porsche Boxster's Secret Brother
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340579/audi-baby-r8-first-spy-shots/)
 
 ### China's Other Defender Lookalike Is A 449 HP SUV With A Very Awkward Name
 
