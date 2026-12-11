@@ -2,13 +2,53 @@
 
 ## Current positioning
 
-Generated internal notes from 2658 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2676 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Stellantis And Chinese Automaker Might Directly Partner In Germany: Report
+
+- Model/program: Stellantis And Chinese Automaker Might Directly Partner In Germany: Report
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2341885/stellantis-china-partner-germany/)
+
+### Nissan Teases 2029 Xterra, Frontier, And Unnamed Body-On-Frame SUV As Part Of U.S. Investment
+
+- Model/program: Nissan Teases 2029 Xterra, Frontier, And Unnamed Body-On-Frame SUV As Part Of U.S. Investment
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/)
+
+### Infiniti Prepping Rogue Hybrid-Based E-Power Variant Plus Two Dedicated Body-On-Frame SUVs
+
+- Model/program: Infiniti Prepping Rogue Hybrid-Based E-Power Variant Plus Two Dedicated Body-On-Frame SUVs
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342799/infiniti-e-power-body-on-frame/)
+
+### V8-Powered Maserati Tridente Concept Hints At A Bespoke Four-Seat GT
+
+- Model/program: V8-Powered Maserati Tridente Concept Hints At A Bespoke Four-Seat GT
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342986/maserati-tridente-concept/)
 
 ### The Bugatti Tourbillon Will Get A High-Priced Grand Sport Version: Report
 
@@ -39,6 +79,146 @@ Generated internal notes from 2658 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2341769/maserati-concept-leak/)
+
+### The Rolls-Royce Cullinan Is Turning Into The Ultimate Electric SUV
+
+- Model/program: The Rolls-Royce Cullinan Is Turning Into The Ultimate Electric SUV
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342944/rolls-royce-cullinan-electric-scoop/)
+
+### Whether Or Not You Believe Harmful Climate Change Is Real, Automakers Are Engineering For It
+
+- Model/program: Whether Or Not You Believe Harmful Climate Change Is Real, Automakers Are Engineering For It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339881/nissan-corrosion-chamber-vehicle-testing/)
+
+### Subaru Just Turned The WRX Wagon Into A Baby Outback
+
+- Model/program: Subaru Just Turned The WRX Wagon Into A Baby Outback
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342905/subaru-wrx-wagon-levorg-layback-x-break/)
+
+### GM's Idea For An Automated Parking System Deliberately Boxes Cars In
+
+- Model/program: GM's Idea For An Automated Parking System Deliberately Boxes Cars In
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342796/general-motors-autonomous-parking-patent-application/)
+
+### Subaru Launches Limited Anniversary BRZ With Tons Of Upgrades To Everything But Power
+
+- Model/program: Subaru Launches Limited Anniversary BRZ With Tons Of Upgrades To Everything But Power
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339569/subaru-brz-ts-zc15-limited-anniversary/)
+
+### BMW Is Now Offering Hands-Free Highway Driving In 21 Countries
+
+- Model/program: BMW Is Now Offering Hands-Free Highway Driving In 21 Countries
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342678/bmw-hands-free-highway-driving/)
+
+### Viral Headlight Flashing Arrest Ends With All Charges Dropped
+
+- Model/program: Viral Headlight Flashing Arrest Ends With All Charges Dropped
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342604/viral-headlight-flash-arrest-charges-dropped/)
+
+### The First Geely Confirmed For Sale In Canada Has Been Announced
+
+- Model/program: The First Geely Confirmed For Sale In Canada Has Been Announced
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342576/geely-e5-suv-first-canada/)
+
+### BMW M5 E34 Reimagined As A Period-Correct AC Schnitzer Track Weapon
+
+- Model/program: BMW M5 E34 Reimagined As A Period-Correct AC Schnitzer Track Weapon
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2339467/bmw-m5-e34-ac-schnitzer-track-weapon/)
+
+### Is This Our First Look At Audi's New Q7 E-Tron?
+
+- Model/program: Is This Our First Look At Audi's New Q7 E-Tron?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342444/audi-q7-etron-prototype-first-spy-shots/)
+
+### Defender-Like BYD Ti7 Finds Market In Mexico After EU And US Bans
+
+- Model/program: Defender-Like BYD Ti7 Finds Market In Mexico After EU And US Bans
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342370/byd-ti7-ev-suv-mexico/)
+
+### Hagerty's 2027 Bull Market List Has Something For Everyone
+
+- Model/program: Hagerty's 2027 Bull Market List Has Something For Everyone
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342284/hagerty-bull-list-collectible-cars-2027/)
+
+### The Galpin GTR1 Is A Forgotten American Supercar
+
+- Model/program: The Galpin GTR1 Is A Forgotten American Supercar
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342144/galpin-gtr1-ford-gt-supercar/)
+
+### Maserati's Comeback Plan Includes A V8, New Levante And A Quattroporte Crossover
+
+- Model/program: Maserati's Comeback Plan Includes A V8, New Levante And A Quattroporte Crossover
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342093/maserati-comeback-plan-v8-new-levante-quattroporte-crossover/)
 
 ### Lucid Gravity Sets New Guinness Record Covering 623 Miles On A Single Charge
 

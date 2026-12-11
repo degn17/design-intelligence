@@ -2,13 +2,153 @@
 
 ## Current positioning
 
-Generated internal notes from 1985 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 1999 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Nissan Is Pouring Money into U.S. Production of New Trucks and SUVs
+
+- Model/program: Nissan Is Pouring Money into U.S. Production of New Trucks and SUVs
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74667128/nissan-us-production-investment-trucks-suvs/)
+
+### U.S. House Unanimously Supports Bill that Bans Chinese Cars; Senate Support Uncertain
+
+- Model/program: U.S. House Unanimously Supports Bill that Bans Chinese Cars; Senate Support Uncertain
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74668585/us-house-bill-to-ban-chinese-cars/)
+
+### Lexus Will Drop Gas-Only Powertrains from Four More Models
+
+- Model/program: Lexus Will Drop Gas-Only Powertrains from Four More Models
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74668100/lexus-four-more-models-going-hybrid-only/)
+
+### View Interior Photos of the 2027 Chevrolet Trax
+
+- Model/program: View Interior Photos of the 2027 Chevrolet Trax
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74667953/2027-chevrolet-trax-updates-revealed-interior-gallery/)
+
+### View Exterior Photos of the 2027 Chevrolet Trax
+
+- Model/program: View Exterior Photos of the 2027 Chevrolet Trax
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74667956/2027-chevrolet-trax-updates-revealed-exterior-gallery/)
+
+### 2029 Maserati Levante
+
+- Model/program: 2029 Maserati Levante
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/maserati/levante)
+
+### The Pilot Sport S6 Is Michelin’s Newest Summer Performance Tire
+
+- Model/program: The Pilot Sport S6 Is Michelin’s Newest Summer Performance Tire
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74666416/michelin-pilot-sport-s6-summer-tire-revealed/)
+
+### View Photos of the 2029 Maserati Levante
+
+- Model/program: View Photos of the 2029 Maserati Levante
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74666080/2029-maserati-levante-revealed-gallery/)
+
+### View Interior Photos of the 2026 BYD Shark
+
+- Model/program: View Interior Photos of the 2026 BYD Shark
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74565957/2026-byd-shark-6-drive-interior-gallery/)
+
+### View Exterior Photos of the 2026 BYD Shark
+
+- Model/program: View Exterior Photos of the 2026 BYD Shark
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74565411/2026-byd-shark-6-drive-exterior-gallery/)
+
+### China’s BYD Shark Pickup Hits Closer to Home
+
+- Model/program: China’s BYD Shark Pickup Hits Closer to Home
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74567465/2026-byd-shark-pickup-drive/)
+
+### Maserati Tridente Is a V-8-Powered Concept with an Expressive Design
+
+- Model/program: Maserati Tridente Is a V-8-Powered Concept with an Expressive Design
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74664298/maserati-tridente-concept-revealed/)
+
+### 2027 Genesis G90’s New Look Is Inspired by the Glamorous GV90
+
+- Model/program: 2027 Genesis G90’s New Look Is Inspired by the Glamorous GV90
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74662701/2027-genesis-g90-refresh-details/)
+
+### Maserati Is Reviving the Levante SUV, and It Will Pack a V-8 Engine
+
+- Model/program: Maserati Is Reviving the Levante SUV, and It Will Pack a V-8 Engine
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74662693/2029-maserati-levante-first-look/)
 
 ### Hyundai Shows Refreshed 2028 Santa Fe with a Completely Different Rear End
 
