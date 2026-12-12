@@ -2,13 +2,33 @@
 
 ## Current positioning
 
-Generated internal notes from 2676 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2691 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### These 7 Competitors To The Hyundai Tucson Offer More Base Horsepower
+
+- Model/program: These 7 Competitors To The Hyundai Tucson Offer More Base Horsepower
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337651/competitors-hyundai-tucson-more-base-model-horsepower/)
+
+### Would You Quit Your Job For $54k? VW Hopes Thousands Of German Workers Will
+
+- Model/program: Would You Quit Your Job For $54k? VW Hopes Thousands Of German Workers Will
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343144/vw-job-cuts-54000-severance-offer/)
 
 ### Stellantis And Chinese Automaker Might Directly Partner In Germany: Report
 
@@ -49,6 +69,136 @@ Generated internal notes from 2676 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2342986/maserati-tridente-concept/)
+
+### The 2027 Miata Starts At $32,295 Delivered, But There's A Catch
+
+- Model/program: The 2027 Miata Starts At $32,295 Delivered, But There's A Catch
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340716/2027-mazda-mx5-miata-pricing/)
+
+### Do You Need A Rear-Wheel-Drive V8-Powered Ford Focus In Your Life?
+
+- Model/program: Do You Need A Rear-Wheel-Drive V8-Powered Ford Focus In Your Life?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2344136/v8-ford-focus-rear-wheel-drive/)
+
+### 2027 Shelby Super Snake Celebrates 60 Years Of An Icon
+
+- Model/program: 2027 Shelby Super Snake Celebrates 60 Years Of An Icon
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2344127/2027-shelby-super-snake/)
+
+### Harley-Davidson's LiveWire Electric Bike Spinoff Goes Bankrupt
+
+- Model/program: Harley-Davidson's LiveWire Electric Bike Spinoff Goes Bankrupt
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2344085/harley-davidson-livewire-bankruptcy/)
+
+### Skoda's 268 HP Kodiaq PHEV Ditches Rear Seats For A Battery
+
+- Model/program: Skoda's 268 HP Kodiaq PHEV Ditches Rear Seats For A Battery
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2344040/skoda-kodiaq-phev-europe/)
+
+### Hyundai And Kia Want Your Parked Car To Run Away When Another Car Catches Fire
+
+- Model/program: Hyundai And Kia Want Your Parked Car To Run Away When Another Car Catches Fire
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340189/hyundai-kia-car-run-away-fire/)
+
+### Someone Just Paid $9 Million To Get One Of McLaren's 2027 F1 Race Cars
+
+- Model/program: Someone Just Paid $9 Million To Get One Of McLaren's 2027 F1 Race Cars
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343919/mclaren-f1-race-car-auction/)
+
+### Hennessey's Venom F5 Carbon Series Is More European Exotic Than American Muscle
+
+- Model/program: Hennessey's Venom F5 Carbon Series Is More European Exotic Than American Muscle
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343914/hennessey-venom-f5-carbon-series/)
+
+### China Is So Far Ahead Of The Rest Of The World That GTA Antics Are Happening In Real Life
+
+- Model/program: China Is So Far Ahead Of The Rest Of The World That GTA Antics Are Happening In Real Life
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340036/beijing-range-rover-crash-gta/)
+
+### Honda Has A New CEO And Promises A Rethink On EV Strategy And When To Go To Market
+
+- Model/program: Honda Has A New CEO And Promises A Rethink On EV Strategy And When To Go To Market
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343552/new-honda-ceo/)
+
+### Maserati's Future EVs And Range-Extenders Will Use Chinese Tech
+
+- Model/program: Maserati's Future EVs And Range-Extenders Will Use Chinese Tech
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343544/maserati-future-ev-chinese-tech/)
+
+### Why The US House Voted To Ban Chinese Cars Through 2042 And What Happens Next
+
+- Model/program: Why The US House Voted To Ban Chinese Cars Through 2042 And What Happens Next
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343420/us-house-approves-chinese-car-ban-through-2042/)
+
+### Ford Working On New Global Affordable Work-Focused Truck Called Frontline
+
+- Model/program: Ford Working On New Global Affordable Work-Focused Truck Called Frontline
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343371/ford-frontline/)
 
 ### The Bugatti Tourbillon Will Get A High-Priced Grand Sport Version: Report
 

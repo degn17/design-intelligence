@@ -2,13 +2,23 @@
 
 ## Current positioning
 
-Generated internal notes from 1999 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2013 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Jensen’s 960-HP Interceptor Revival in Doubt as Company Enters Liquidation
+
+- Model/program: Jensen’s 960-HP Interceptor Revival in Doubt as Company Enters Liquidation
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74681883/jensen-interceptor-revival-in-doubt-potato-shed-limited-liquidation/)
 
 ### Nissan Is Pouring Money into U.S. Production of New Trucks and SUVs
 
@@ -19,6 +29,136 @@ Generated internal notes from 1999 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/news/a74667128/nissan-us-production-investment-trucks-suvs/)
+
+### Tested: Dodge Charger Gets a Little Quicker with Direct Connection Parts
+
+- Model/program: Tested: Dodge Charger Gets a Little Quicker with Direct Connection Parts
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74656395/2027-dodge-charger-direct-connection-parts-tested/)
+
+### 10Best Car Events You’ve Never Heard Of
+
+- Model/program: 10Best Car Events You’ve Never Heard Of
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74653980/10best-car-events-youve-never-heard-of/)
+
+### Ford’s New Frontline Pickup Will Be a No-Frills Work Truck Sold Overseas
+
+- Model/program: Ford’s New Frontline Pickup Will Be a No-Frills Work Truck Sold Overseas
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74678505/2027-ford-frontline-work-truck-teaser/)
+
+### 2030 Nissan Xterra
+
+- Model/program: 2030 Nissan Xterra
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/nissan/xterra-2030)
+
+### View Interior Photos of the 2027 Honda Accord
+
+- Model/program: View Interior Photos of the 2027 Honda Accord
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74614031/2027-honda-accord-interior-gallery/)
+
+### View Exterior Photos of the 2027 Honda Accord
+
+- Model/program: View Exterior Photos of the 2027 Honda Accord
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74614029/2027-honda-accord-exterior-gallery/)
+
+### Nissan Is Pushing the Xterra’s Return to 2029 at the Earliest
+
+- Model/program: Nissan Is Pushing the Xterra’s Return to 2029 at the Earliest
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74677858/nissan-xterra-delayed-summer-2029/)
+
+### 2028 BMW X7
+
+- Model/program: 2028 BMW X7
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/bmw/x7-2028)
+
+### Study: Rising Fuel Prices Drove a Blue Wave Among Pickup Truck Owners
+
+- Model/program: Study: Rising Fuel Prices Drove a Blue Wave Among Pickup Truck Owners
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74676104/study-midterm-election-blue-wave-pickup-truck-owners/)
+
+### Mercedes Patents Simulated Exhaust System That Fakes Flames
+
+- Model/program: Mercedes Patents Simulated Exhaust System That Fakes Flames
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74676077/mercedes-fake-flame-shooting-exhaust-patent/)
+
+### 2026 Ineos Grenadier Long-Term Intro: How Tough Is the Fieldmaster Really?
+
+- Model/program: 2026 Ineos Grenadier Long-Term Intro: How Tough Is the Fieldmaster Really?
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74641695/2026-ineos-grenadier-fieldmaster-reliability-maintenance/)
+
+### View Interior Photos of the 2026 Ineos Grenadier Fieldmaster
+
+- Model/program: View Interior Photos of the 2026 Ineos Grenadier Fieldmaster
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74632085/2026-ineos-grenadier-fieldmaster-reliability-maintenance-interior-gallery/)
+
+### View Exterior Photos of the 2026 Ineos Grenadier Fieldmaster
+
+- Model/program: View Exterior Photos of the 2026 Ineos Grenadier Fieldmaster
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74632021/2026-ineos-grenadier-fieldmaster-reliability-maintenance-exterior-gallery/)
 
 ### U.S. House Unanimously Supports Bill that Bans Chinese Cars; Senate Support Uncertain
 
