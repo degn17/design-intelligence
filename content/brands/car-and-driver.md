@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 2013 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2015 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -19,6 +19,26 @@ Generated internal notes from 2013 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/news/a74681883/jensen-interceptor-revival-in-doubt-potato-shed-limited-liquidation/)
+
+### This Frankenstein Ford Focus on Bring a Trailer Has the Heart of a Mustang
+
+- Model/program: This Frankenstein Ford Focus on Bring a Trailer Has the Heart of a Mustang
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74645299/2001-ford-focus-v8-bring-a-trailer-auction/)
+
+### Elana Scherr: Can Your Car Come Out to Play?
+
+- Model/program: Elana Scherr: Can Your Car Come Out to Play?
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/columns/a74667246/elana-scherr-column-january-february-2027/)
 
 ### Nissan Is Pouring Money into U.S. Production of New Trucks and SUVs
 

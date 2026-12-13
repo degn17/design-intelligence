@@ -2,13 +2,23 @@
 
 ## Current positioning
 
-Generated internal notes from 2691 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2700 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### 5 Auto Trends That Need To Stop In 2027
+
+- Model/program: 5 Auto Trends That Need To Stop In 2027
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337737/automotive-trends-that-need-to-stop-in-2027/)
 
 ### These 7 Competitors To The Hyundai Tucson Offer More Base Horsepower
 
@@ -29,6 +39,86 @@ Generated internal notes from 2691 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2343144/vw-job-cuts-54000-severance-offer/)
+
+### Toyota's Forgotten RAV4 EV Just Popped Up On eBay For $2,500 With A Catch
+
+- Model/program: Toyota's Forgotten RAV4 EV Just Popped Up On eBay For $2,500 With A Catch
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340993/first-gen-toyota-rav4-ev-for-sale-ebay/)
+
+### Consumer Reports' Most Reliable Car Isn't From The Most Reliable Brand
+
+- Model/program: Consumer Reports' Most Reliable Car Isn't From The Most Reliable Brand
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337709/consumer-reports-most-reliable-car-vs-brand-subaru-toyota/)
+
+### Get Almost 500 HP On The Cheap With A Used Chevy Blazer EV Police Car
+
+- Model/program: Get Almost 500 HP On The Cheap With A Used Chevy Blazer EV Police Car
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337706/used-chevy-blazer-ev-police-pursuit-vehicle-cheap-500-hp/)
+
+### What Are The Cheapest Porsches You Can Buy Used?
+
+- Model/program: What Are The Cheapest Porsches You Can Buy Used?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337682/cheapest-used-porsches-buy-used/)
+
+### What Makes Toyota's 2JZ Inline-6 So Durable And Reliable?
+
+- Model/program: What Makes Toyota's 2JZ Inline-6 So Durable And Reliable?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337669/what-makes-toyota-2jz-inline-six-cylinder-engine-so-durable-reliable/)
+
+### 2028 Genesis G90 Is All Glamour And No Grille
+
+- Model/program: 2028 Genesis G90 Is All Glamour And No Grille
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342493/2028-genesis-g90-refresh/)
+
+### Why NASCAR 'Clarified' The 'Double Yellow Line' Rule
+
+- Model/program: Why NASCAR 'Clarified' The 'Double Yellow Line' Rule
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337666/why-nascar-clarified-double-yellow-line-rule-controversial/)
+
+### Shockingly, C8s Don't Have The Highest Skidpad Grip Of Any Corvette Generation
+
+- Model/program: Shockingly, C8s Don't Have The Highest Skidpad Grip Of Any Corvette Generation
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2337661/corvette-skidpad-grip-c7-vs-c8/)
 
 ### Stellantis And Chinese Automaker Might Directly Partner In Germany: Report
 
