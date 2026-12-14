@@ -2,13 +2,133 @@
 
 ## Current positioning
 
-Generated internal notes from 2015 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2027 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Infiniti Revives the Manual Sports Sedan with the New Q50S
+
+- Model/program: Infiniti Revives the Manual Sports Sedan with the New Q50S
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74677879/2028-infiniti-q50s-teaser-details-confirmed/)
+
+### 10Best and Worst Car Features
+
+- Model/program: 10Best and Worst Car Features
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74644007/10best-2027-best-and-worst-car-features/)
+
+### These Cars Have Won 10Best the Most
+
+- Model/program: These Cars Have Won 10Best the Most
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/g15084479/cream-of-the-crop-the-winningest-cars-in-10best-history/)
+
+### See Exterior Photos of the New 2027 Nissan Skyline
+
+- Model/program: See Exterior Photos of the New 2027 Nissan Skyline
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74687379/2027-nissan-skyline-revealed-exterior-gallery/)
+
+### Nissan’s New Skyline Is Our First Look at Infiniti’s U.S.-Bound Sports Sedan
+
+- Model/program: Nissan’s New Skyline Is Our First Look at Infiniti’s U.S.-Bound Sports Sedan
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74687368/2027-nissan-skyline-revealed/)
+
+### See Interior Photos of the New 2027 Nissan Skyline
+
+- Model/program: See Interior Photos of the New 2027 Nissan Skyline
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74687440/2027-nissan-skyline-revealed-interior-gallery/)
+
+### This Datsun Was the Proto-Miata, 20 Years Earlier
+
+- Model/program: This Datsun Was the Proto-Miata, 20 Years Earlier
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74657545/1969-datsun-2000-roadster-bring-a-trailer-auction/)
+
+### What's the Best Time of Year to Buy a Car?
+
+- Model/program: What's the Best Time of Year to Buy a Car?
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/shopping-advice/a69827887/best-time-to-buy-a-car-december/)
+
+### The Ultimate Crate Engine for Your Porsche 911 Revs to 11,000 RPM
+
+- Model/program: The Ultimate Crate Engine for Your Porsche 911 Revs to 11,000 RPM
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74682045/porsche-911-swindon-powertrain-flat-six-crate-engine/)
+
+### Northern Exposure: To the Arctic Circle by Ford Ranger Raptor
+
+- Model/program: Northern Exposure: To the Arctic Circle by Ford Ranger Raptor
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74642428/arctic-circle-by-ford-ranger-raptor/)
+
+### Editor’s Letter: Jonathon Ramsey's Epic Road Trip, and a Preview of This Year’s 10Best Cars
+
+- Model/program: Editor’s Letter: Jonathon Ramsey's Epic Road Trip, and a Preview of This Year’s 10Best Cars
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74641728/editors-letter-january-february-2027/)
+
+### What to Bring on an Adventure Drive
+
+- Model/program: What to Bring on an Adventure Drive
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74667766/what-to-bring-on-an-adventure-drive/)
 
 ### Jensen’s 960-HP Interceptor Revival in Doubt as Company Enters Liquidation
 

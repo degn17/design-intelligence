@@ -2,13 +2,63 @@
 
 ## Current positioning
 
-Generated internal notes from 2700 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2712 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Infiniti Brings Back Rear-Wheel Drive, V6-Powered, Manual Transmission-Equipped Sports Sedan With Q50S
+
+- Model/program: Infiniti Brings Back Rear-Wheel Drive, V6-Powered, Manual Transmission-Equipped Sports Sedan With Q50S
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343913/infiniti-q50s-manual-transmission-sports-sedan/)
+
+### Six Mechanics Hand-Build The Engine In This 10-Unit Subaru WRX Special
+
+- Model/program: Six Mechanics Hand-Build The Engine In This 10-Unit Subaru WRX Special
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2344829/subaru-hand-built-engine-collector/)
+
+### 2027 Nissan Skyline Sedan Debuts With Twin-Turbo V6 And Manual Option
+
+- Model/program: 2027 Nissan Skyline Sedan Debuts With Twin-Turbo V6 And Manual Option
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2344696/2027-nissan-skyline/)
+
+### Grand Theft Auto VI Cleans Up Game Awards, Wins Game Of The Year
+
+- Model/program: Grand Theft Auto VI Cleans Up Game Awards, Wins Game Of The Year
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2344638/gta6-wins-goty/)
+
+### These 5 Toyotas Maintain Their 5-Year Value Better Than The Rest
+
+- Model/program: These 5 Toyotas Maintain Their 5-Year Value Better Than The Rest
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340245/toyotas-maintain-5-year-value-best/)
 
 ### 5 Auto Trends That Need To Stop In 2027
 
@@ -19,6 +69,76 @@ Generated internal notes from 2700 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2337737/automotive-trends-that-need-to-stop-in-2027/)
+
+### TRD Is Cooking Up Something Special Based On The Original Toyota 86
+
+- Model/program: TRD Is Cooking Up Something Special Based On The Original Toyota 86
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343128/trd-50th-anniversary-toyota-86-concept/)
+
+### 5 Things You Didn't Realize About Fog Lights
+
+- Model/program: 5 Things You Didn't Realize About Fog Lights
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340274/things-you-didnt-realize-about-fog-lights/)
+
+### Is The Ford Bronco's 2.3-Liter EcoBoost Really The Same Engine As The Ranger's?
+
+- Model/program: Is The Ford Bronco's 2.3-Liter EcoBoost Really The Same Engine As The Ranger's?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342208/bronco-vs-ranger-2-3-liter-ecoboost-differences/)
+
+### Why Did GM Give The Oldsmobile Toronado Front-Wheel Drive?
+
+- Model/program: Why Did GM Give The Oldsmobile Toronado Front-Wheel Drive?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2342164/why-gm-gave-oldsmobile-toronado-front-wheel-drive/)
+
+### Why Stiction Can Be A Major Problem For Diesel Engines
+
+- Model/program: Why Stiction Can Be A Major Problem For Diesel Engines
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2340838/stiction-vs-friction-big-problem-diesel-engines/)
+
+### Mansory Is Trying To Sell Its Green Carbon Bugatti Mistral For $15 Million
+
+- Model/program: Mansory Is Trying To Sell Its Green Carbon Bugatti Mistral For $15 Million
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2343109/mansory-bugatti-mistral-for-sale/)
+
+### Parking Barnacles Are Legally Questionable And Rather Terrifying To Behold
+
+- Model/program: Parking Barnacles Are Legally Questionable And Rather Terrifying To Behold
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2338084/parking-barnacles-legally-questionable-creepy-looking/)
 
 ### These 7 Competitors To The Hyundai Tucson Offer More Base Horsepower
 
