@@ -2,13 +2,193 @@
 
 ## Current positioning
 
-Generated internal notes from 2027 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2045 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Mercedes-AMG Adds a GT XX-Inspired Orange Record Package to the GT 4-Door
+
+- Model/program: Mercedes-AMG Adds a GT XX-Inspired Orange Record Package to the GT 4-Door
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74709487/2027-mercedes-amg-gt-4-door-orange-record-package-revealed/)
+
+### Stellantis to Pause All North American Production in Early 2027
+
+- Model/program: Stellantis to Pause All North American Production in Early 2027
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74708775/stellantis-idling-north-american-production/)
+
+### Car and Driver's 10Best Cars, Trucks, and SUVs Through the Decades
+
+- Model/program: Car and Driver's 10Best Cars, Trucks, and SUVs Through the Decades
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/g15084294/the-best-around-car-and-drivers-10best-cars-through-the-decades/)
+
+### Honda Accord: Car and Driver 2027 10Best
+
+- Model/program: Honda Accord: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74642581/10best-2027-honda-accord/)
+
+### Kia Telluride: Car and Driver 2027 10Best
+
+- Model/program: Kia Telluride: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74643015/10best-2027-kia-telluride/)
+
+### Ram 1500: Car and Driver 2027 10Best
+
+- Model/program: Ram 1500: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74643203/10best-2027-ram-1500/)
+
+### Lucid Air: Car and Driver 2027 10Best
+
+- Model/program: Lucid Air: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74643104/10best-2027-lucid-air/)
+
+### Chevrolet Trax: Car and Driver 2027 10Best
+
+- Model/program: Chevrolet Trax: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74642230/10best-2027-chevrolet-trax/)
+
+### Rivian R2: Car and Driver 2027 10Best
+
+- Model/program: Rivian R2: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74643439/10best-2027-rivian-r2/)
+
+### Chevrolet Corvette: Car and Driver 2027 10Best
+
+- Model/program: Chevrolet Corvette: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74641986/10best-2027-chevrolet-corvette/)
+
+### 10Best Cars, Trucks, and SUVs for 2027
+
+- Model/program: 10Best Cars, Trucks, and SUVs for 2027
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74641887/10best-2027/)
+
+### Honda Civic: Car and Driver 2027 10Best
+
+- Model/program: Honda Civic: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74642679/10best-2027-honda-civic/)
+
+### Honda CR-V: Car and Driver 2027 10Best
+
+- Model/program: Honda CR-V: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74642789/10best-2027-honda-cr-v/)
+
+### Subaru BRZ and Toyota GR86: Car and Driver 2027 10Best
+
+- Model/program: Subaru BRZ and Toyota GR86: Car and Driver 2027 10Best
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74643660/10best-2027-subaru-brz-toyota-gr86/)
+
+### 2028 Mercedes-AMG GLC53 EV
+
+- Model/program: 2028 Mercedes-AMG GLC53 EV
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/mercedes-amg/glc53-ev)
+
+### 2028 Mercedes-AMG GLC53 EV Makes 671 HP and Fake Six-Cylinder Noises
+
+- Model/program: 2028 Mercedes-AMG GLC53 EV Makes 671 HP and Fake Six-Cylinder Noises
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74700480/2028-mercedes-amg-glc53-ev-revealed/)
+
+### View Exterior Photos of the 2028 Mercedes-AMG GLC53 EV
+
+- Model/program: View Exterior Photos of the 2028 Mercedes-AMG GLC53 EV
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74699625/2028-mercedes-amg-glc53-ev-revealed-exterior-gallery/)
+
+### View Interior Photos of the 2028 Mercedes-AMG GLC53 EV
+
+- Model/program: View Interior Photos of the 2028 Mercedes-AMG GLC53 EV
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74699626/2028-mercedes-amg-glc53-ev-revealed-interior-gallery/)
 
 ### Infiniti Revives the Manual Sports Sedan with the New Q50S
 

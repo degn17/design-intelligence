@@ -2,13 +2,73 @@
 
 ## Current positioning
 
-Generated internal notes from 2712 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2725 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### This Air-Cooled Crate Engine Hits 11,000 RPM And Costs More Than A New 911 GTS
+
+- Model/program: This Air-Cooled Crate Engine Hits 11,000 RPM And Costs More Than A New 911 GTS
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345133/porsche-911-crate-engine-11000-rpm-price/)
+
+### Europe Clears The Road For Tesla's Hands-Free Driving
+
+- Model/program: Europe Clears The Road For Tesla's Hands-Free Driving
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347018/europe-clears-road-tesla-hands-free/)
+
+### Brabus Has Created The Ultimate One-Off G-Class, Cullinan, And Continental GTC
+
+- Model/program: Brabus Has Created The Ultimate One-Off G-Class, Cullinan, And Continental GTC
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346238/brabus-elie-saab-mercedes-bentley-rolls-royce/)
+
+### Skoda's Octavia Is Getting A Facelift, But Where's All That Vision O Cool?
+
+- Model/program: Skoda's Octavia Is Getting A Facelift, But Where's All That Vision O Cool?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346316/skoda-octavia-second-facelift-spy-shots/)
+
+### Nissan Skyline Wagon Imagined As The Stagea's Spiritual Successor
+
+- Model/program: Nissan Skyline Wagon Imagined As The Stagea's Spiritual Successor
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346234/nissan-skyline-wagon-imagined-stagea-revival/)
+
+### Stellantis Idling 9 Plants To Help Reduce Inventory
+
+- Model/program: Stellantis Idling 9 Plants To Help Reduce Inventory
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346212/stellantis-idle-9-plants/)
 
 ### Infiniti Brings Back Rear-Wheel Drive, V6-Powered, Manual Transmission-Equipped Sports Sedan With Q50S
 
@@ -59,6 +119,76 @@ Generated internal notes from 2712 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2340245/toyotas-maintain-5-year-value-best/)
+
+### The Thai-Spec Honda CR-V HRC TrailSport Is Cooler Than Yours
+
+- Model/program: The Thai-Spec Honda CR-V HRC TrailSport Is Cooler Than Yours
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346081/thai-honda-cr-v-hrc-trailsport/)
+
+### Electrify America To Continue Expanding Network After Dieselgate Commitment Ends
+
+- Model/program: Electrify America To Continue Expanding Network After Dieselgate Commitment Ends
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345098/electrify-america-continue-dieselgate-commitment-ends/)
+
+### Bafflingly, New York City Man With Nearly 1,200 Speeding Tickets Still Has License And Car
+
+- Model/program: Bafflingly, New York City Man With Nearly 1,200 Speeding Tickets Still Has License And Car
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2344711/nyc-audi-a6-1200-speeding-tickets/)
+
+### Sure, Audi Approved The New U.S. Plant But Parent Company VW Dragging Feet
+
+- Model/program: Sure, Audi Approved The New U.S. Plant But Parent Company VW Dragging Feet
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345847/vw-delayed-audi-plant-vote/)
+
+### The Ferrari SF90 Has Been Turned Into A Wild F40 Tribute
+
+- Model/program: The Ferrari SF90 Has Been Turned Into A Wild F40 Tribute
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345813/venuum-v4x/)
+
+### Chevrolet's Compact Joy EV Is Actually A Chinese Hatch For South America
+
+- Model/program: Chevrolet's Compact Joy EV Is Actually A Chinese Hatch For South America
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2344677/chevrolet-joy-ev-chinese-hatch-south-america/)
+
+### Electric BMW M3 To Debut At 2027 CES
+
+- Model/program: Electric BMW M3 To Debut At 2027 CES
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345660/2028-bmw-m3-electric-debut-ces/)
 
 ### 5 Auto Trends That Need To Stop In 2027
 
