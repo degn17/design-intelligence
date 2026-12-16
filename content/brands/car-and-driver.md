@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 2045 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2049 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -189,6 +189,46 @@ Generated internal notes from 2045 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/photos/a74699626/2028-mercedes-amg-glc53-ev-revealed-interior-gallery/)
+
+### Rivian R2 Premium Offers Luxe Features in a More Affordable Trim
+
+- Model/program: Rivian R2 Premium Offers Luxe Features in a More Affordable Trim
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74713162/2027-rivian-r2-premium-revealed/)
+
+### 2027 Toyota GR Corolla Adds Sublime Green Paint Color
+
+- Model/program: 2027 Toyota GR Corolla Adds Sublime Green Paint Color
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74712140/2027-toyota-gr-corolla-new-green-paint-pricing/)
+
+### These Are the Most Comfortable SUVs You Can Buy
+
+- Model/program: These Are the Most Comfortable SUVs You Can Buy
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74655890/most-comfortable-suvs/)
+
+### China Warns U.S. Automakers over Support for Looming Car Ban
+
+- Model/program: China Warns U.S. Automakers over Support for Looming Car Ban
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74712044/china-auto-ban-warning/)
 
 ### Infiniti Revives the Manual Sports Sedan with the New Q50S
 

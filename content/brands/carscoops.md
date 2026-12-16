@@ -2,13 +2,43 @@
 
 ## Current positioning
 
-Generated internal notes from 2725 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2733 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Quad Motors Or Quad Tailpipes? BMW's Next Gas M3 Leaks Before EV Sibling's Debut
+
+- Model/program: Quad Motors Or Quad Tailpipes? BMW's Next Gas M3 Leaks Before EV Sibling's Debut
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347586/bmw-next-gas-m3-design-patent-leaks/)
+
+### Rivian's Cheaper R2 Premium Is Ready To Go, Standard Model Still To Come
+
+- Model/program: Rivian's Cheaper R2 Premium Is Ready To Go, Standard Model Still To Come
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347530/rivian-r2-premium-rwd/)
+
+### Faraday Future Is Finally Giving Up On The Auto Industry After Spending $4 Billion On EVs
+
+- Model/program: Faraday Future Is Finally Giving Up On The Auto Industry After Spending $4 Billion On EVs
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347448/faraday-future-exits-auto-industry/)
 
 ### This Air-Cooled Crate Engine Hits 11,000 RPM And Costs More Than A New 911 GTS
 
@@ -69,6 +99,56 @@ Generated internal notes from 2725 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2346212/stellantis-idle-9-plants/)
+
+### Toyota Hilux Might Finally Get A Proper Hybrid Or PHEV After All
+
+- Model/program: Toyota Hilux Might Finally Get A Proper Hybrid Or PHEV After All
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345885/toyota-hilux-hybrid-phev/)
+
+### Mercedes-AMG CLE 646 Crushes M4 CSL At The 'Ring With More V8 CLEs Confirmed
+
+- Model/program: Mercedes-AMG CLE 646 Crushes M4 CSL At The 'Ring With More V8 CLEs Confirmed
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347407/mercedes-amg-cle-646-nurburgring/)
+
+### Is BMW Actively Working On An Electric M3 CS For 2028?
+
+- Model/program: Is BMW Actively Working On An Electric M3 CS For 2028?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347401/electric-bmw-m3-cs-spy-shots/)
+
+### Chevy's New Corvette Z06 GT3.R EVO Looks Meaner And Is More Closely Linked To The Road Car
+
+- Model/program: Chevy's New Corvette Z06 GT3.R EVO Looks Meaner And Is More Closely Linked To The Road Car
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345498/2027-chevrolet-corvette-zo6-gt3r-evo/)
+
+### 2027 Mercedes-AMG GLC53 Packs Big Electric Power Into Compact SUV
+
+- Model/program: 2027 Mercedes-AMG GLC53 Packs Big Electric Power Into Compact SUV
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347174/electric-mercedes-amg-glc-53-debut/)
 
 ### Infiniti Brings Back Rear-Wheel Drive, V6-Powered, Manual Transmission-Equipped Sports Sedan With Q50S
 
