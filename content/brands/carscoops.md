@@ -2,13 +2,23 @@
 
 ## Current positioning
 
-Generated internal notes from 2733 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2741 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Subaru Teases Mystery Sports Car For Tokyo, And We Might Know What It Is
+
+- Model/program: Subaru Teases Mystery Sports Car For Tokyo, And We Might Know What It Is
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348903/subaru-teases-mystery-sports-car-tokyo/)
 
 ### Quad Motors Or Quad Tailpipes? BMW's Next Gas M3 Leaks Before EV Sibling's Debut
 
@@ -39,6 +49,76 @@ Generated internal notes from 2733 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2347448/faraday-future-exits-auto-industry/)
+
+### After The Electric M3, BMW Is Going Bonkers With An iX4 M
+
+- Model/program: After The Electric M3, BMW Is Going Bonkers With An iX4 M
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348765/bmw-ix4-m-spy-shots/)
+
+### Japan's Honda HR-V Twin Gains RS Hybrid With Fake Gears
+
+- Model/program: Japan's Honda HR-V Twin Gains RS Hybrid With Fake Gears
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346852/2027-honda-zr-v-hybrid-rs-japan/)
+
+### Mazda Gives The CX-50 Hybrid More Power And All-Terrain Tires
+
+- Model/program: Mazda Gives The CX-50 Hybrid More Power And All-Terrain Tires
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346729/2027-mazda-cx-50-updates/)
+
+### Lithia Will Refund $2.2 Million After Oregon Investigated Hidden Dealer Markups
+
+- Model/program: Lithia Will Refund $2.2 Million After Oregon Investigated Hidden Dealer Markups
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348595/lithia-refund-hidden-dealer-markups/)
+
+### The Honda Pilot TrailSport Elite Lets You Go Off-Roading In Comfort
+
+- Model/program: The Honda Pilot TrailSport Elite Lets You Go Off-Roading In Comfort
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348487/honda-pilot-trailsport-elite/)
+
+### Audi Wants To Read Your Mind, Because That's Not Creepy
+
+- Model/program: Audi Wants To Read Your Mind, Because That's Not Creepy
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346227/audi-wants-to-read-your-mind-patent/)
+
+### REO Trucks Says It Has Over 100,000 Reservations For Runabout Range
+
+- Model/program: REO Trucks Says It Has Over 100,000 Reservations For Runabout Range
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348350/reo-trucks-runabout-reservations/)
 
 ### This Air-Cooled Crate Engine Hits 11,000 RPM And Costs More Than A New 911 GTS
 

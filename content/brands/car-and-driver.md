@@ -2,13 +2,93 @@
 
 ## Current positioning
 
-Generated internal notes from 2049 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2057 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Scout Has Ideas to Keep Extended-Range EVs Going After Battery Failure
+
+- Model/program: Scout Has Ideas to Keep Extended-Range EVs Going After Battery Failure
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74682046/scout-range-extender-emergency-operation-patent/)
+
+### The Microverdi Shrinks the SUV Form Factor into an Adorable EV
+
+- Model/program: The Microverdi Shrinks the SUV Form Factor into an Adorable EV
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74724572/microverdi-tiny-electric-suv-revealed/)
+
+### Rivian’s D2 Is an R2 Designed for Driverless Uber Rides
+
+- Model/program: Rivian’s D2 Is an R2 Designed for Driverless Uber Rides
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74723857/rivian-d2-driverless-taxi-revealed/)
+
+### BMW Group Taps Maximilian Missoni to Replace Adrian van Hooydonk
+
+- Model/program: BMW Group Taps Maximilian Missoni to Replace Adrian van Hooydonk
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74724103/maximilian-missoni-replaces-adrian-van-hooydonk-bmw-design-head/)
+
+### Toyota Recalls 122K Hybrid Tundra and Sequoia Models over Engine Debris
+
+- Model/program: Toyota Recalls 122K Hybrid Tundra and Sequoia Models over Engine Debris
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74720766/toyota-tundra-sequoia-hybrid-engine-debris-recall/)
+
+### View Photos of the 1979 Chrysler 300
+
+- Model/program: View Photos of the 1979 Chrysler 300
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74666566/1979-chrysler-300-archive-test-gallery/)
+
+### Tested: 1979 Chrysler 300 Is a Car at a Crossroad
+
+- Model/program: Tested: 1979 Chrysler 300 Is a Car at a Crossroad
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74697578/1979-chrysler-300-archive-test/)
+
+### ‘Gran Turismo’s’ Special PS5 Controller Gets a Tech Inspection
+
+- Model/program: ‘Gran Turismo’s’ Special PS5 Controller Gets a Tech Inspection
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74688449/gran-turismo-limited-edition-ps5-controller-review/)
 
 ### Mercedes-AMG Adds a GT XX-Inspired Orange Record Package to the GT 4-Door
 
