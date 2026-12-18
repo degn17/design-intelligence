@@ -2,13 +2,123 @@
 
 ## Current positioning
 
-Generated internal notes from 2057 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2068 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### A 1582-HP Chinese Car Is Now the Fastest EV to Lap the ’Ring
+
+- Model/program: A 1582-HP Chinese Car Is Now the Fastest EV to Lap the ’Ring
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74736146/denza-z-racing-fastest-production-ev-nurburgring-time/)
+
+### Congress Passes Ban Keeping Chinese Cars Out of the U.S. Until at Least 2042
+
+- Model/program: Congress Passes Ban Keeping Chinese Cars Out of the U.S. Until at Least 2042
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74734197/congress-passes-chinese-car-ban/)
+
+### Audi Confirms a Scout-Based, Off-Road SUV Will Be Built in the U.S.
+
+- Model/program: Audi Confirms a Scout-Based, Off-Road SUV Will Be Built in the U.S.
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74734707/audi-scout-based-off-road-suv-built-america/)
+
+### Lucid Recalls Basically Every Air Ever Sold over Airbag Issue
+
+- Model/program: Lucid Recalls Basically Every Air Ever Sold over Airbag Issue
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74732229/lucid-air-airbag-recall/)
+
+### Toyota Could Knock GM off the Top of the U.S. Auto Sales Charts
+
+- Model/program: Toyota Could Knock GM off the Top of the U.S. Auto Sales Charts
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74732764/toyota-could-pass-gm-us-auto-sales/)
+
+### Tested: 2027 Genesis GV60 Is a Refined, Charming Urban Runabout
+
+- Model/program: Tested: 2027 Genesis GV60 Is a Refined, Charming Urban Runabout
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74707629/2027-genesis-gv60-prestige-awd-test/)
+
+### View Interior Photos of the 2027 Genesis GV60 Prestige
+
+- Model/program: View Interior Photos of the 2027 Genesis GV60 Prestige
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74699511/2027-genesis-gv60-prestige-test-interior-gallery/)
+
+### View Exterior Photos of the 2027 Genesis GV60 Prestige
+
+- Model/program: View Exterior Photos of the 2027 Genesis GV60 Prestige
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74699424/2027-genesis-gv60-prestige-test-exterior-gallery/)
+
+### 10Best Cars, Trucks, and SUVs for 2027
+
+- Model/program: 10Best Cars, Trucks, and SUVs for 2027
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74732408/10best-cars-2027-listicle/)
+
+### 2027 Nissan Leaf Loses Base Model, and That Brings a Big Price Hike
+
+- Model/program: 2027 Nissan Leaf Loses Base Model, and That Brings a Big Price Hike
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74732711/2027-nissan-leaf-price-range/)
+
+### 2027 Nissan Leaf
+
+- Model/program: 2027 Nissan Leaf
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/nissan/leaf)
 
 ### Scout Has Ideas to Keep Extended-Range EVs Going After Battery Failure
 

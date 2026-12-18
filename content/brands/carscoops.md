@@ -2,13 +2,23 @@
 
 ## Current positioning
 
-Generated internal notes from 2741 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2752 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### China's BYD Denza Z Just Lapped The Ring Faster Than A 911 GT3, But Not A Corvette ZR1
+
+- Model/program: China's BYD Denza Z Just Lapped The Ring Faster Than A 911 GT3, But Not A Corvette ZR1
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350150/chinese-denza-z-sets-nurburgring-ev-record/)
 
 ### Subaru Teases Mystery Sports Car For Tokyo, And We Might Know What It Is
 
@@ -19,6 +29,106 @@ Generated internal notes from 2741 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2348903/subaru-teases-mystery-sports-car-tokyo/)
+
+### 6 Gas Station Chains Accused Of Price Fixing Thanks To Everyone's Favorite New Technology, 'AI'
+
+- Model/program: 6 Gas Station Chains Accused Of Price Fixing Thanks To Everyone's Favorite New Technology, 'AI'
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347552/gas-station-chains-ai-price-fixing/)
+
+### Could The Lexus LFA Successor Actually Return With A Twin-Turbo V8?
+
+- Model/program: Could The Lexus LFA Successor Actually Return With A Twin-Turbo V8?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350009/lexus-lfa-v8-successor/)
+
+### The New Default High Performance Tire Is The Michelin Pilot Sport S 6
+
+- Model/program: The New Default High Performance Tire Is The Michelin Pilot Sport S 6
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347354/michelin-pilot-sport-s-6/)
+
+### Scout Motors Will Build A New Audi On Its Body-On-Frame Platform
+
+- Model/program: Scout Motors Will Build A New Audi On Its Body-On-Frame Platform
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349850/scout-motors-platform-audi/)
+
+### After EU Ban, BYD Is Now Fighting JLR To Sell The Ti7 In The UK
+
+- Model/program: After EU Ban, BYD Is Now Fighting JLR To Sell The Ti7 In The UK
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349745/byd-ti7-uk-ban/)
+
+### This Illinois Firm Is Building 700 HP Defender Restomods
+
+- Model/program: This Illinois Firm Is Building 700 HP Defender Restomods
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347294/monarch-land-rover-defender-100/)
+
+### BMW's Design Boss Is Stepping Down After Giving Us The i8, Neue Klasse 3 Series And Some Very Big Grilles
+
+- Model/program: BMW's Design Boss Is Stepping Down After Giving Us The i8, Neue Klasse 3 Series And Some Very Big Grilles
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349534/bmw-design-boss-adrian-van-hooydonk-steps-down/)
+
+### Lynk & Co's 900L Desperately Wants To Be A Range Rover
+
+- Model/program: Lynk & Co's 900L Desperately Wants To Be A Range Rover
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349257/lynk-and-co-900l-china/)
+
+### Audi's US Plant Is Definitely Happening
+
+- Model/program: Audi's US Plant Is Definitely Happening
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349229/audi-us-plant-wins-board-approval/)
+
+### Jeep Idling Toledo South Plant Starting February 15 To Retool For Ram Dakota
+
+- Model/program: Jeep Idling Toledo South Plant Starting February 15 To Retool For Ram Dakota
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348913/toledo-retool-ram-dakota/)
 
 ### Quad Motors Or Quad Tailpipes? BMW's Next Gas M3 Leaks Before EV Sibling's Debut
 
