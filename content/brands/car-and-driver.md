@@ -2,13 +2,123 @@
 
 ## Current positioning
 
-Generated internal notes from 2068 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2079 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Genesis Is Considering Multiple Engines for the Magma GT, Including a Racing-Derived V-8
+
+- Model/program: Genesis Is Considering Multiple Engines for the Magma GT, Including a Racing-Derived V-8
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74746965/genesis-magma-gt-multiple-engines-including-racing-derived-v-8/)
+
+### Volvo Is Selling Two Plants to Parent Company Geely to Cut Costs
+
+- Model/program: Volvo Is Selling Two Plants to Parent Company Geely to Cut Costs
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74746556/volvo-sells-two-factories-geely/)
+
+### Red-Nosed Rivians Spread Holiday Cheer in Festive Winter Update
+
+- Model/program: Red-Nosed Rivians Spread Holiday Cheer in Festive Winter Update
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74744730/rivian-holiday-mode-update-2026/)
+
+### Hyundai Is Going Racing with a Front-Engine, Rear-Drive Sports Car
+
+- Model/program: Hyundai Is Going Racing with a Front-Engine, Rear-Drive Sports Car
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74743952/hyundai-project-n-gt-front-engine-rear-drive-car-announced/)
+
+### BMW Axes the 230i, Making Entry Into BMW’s Coupe Lineup More Expensive
+
+- Model/program: BMW Axes the 230i, Making Entry Into BMW’s Coupe Lineup More Expensive
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74743568/bmw-230i-dead-confirmed/)
+
+### 2027 Hyundai Ioniq 9 Black Ink Edition Is a Stealthy Electric Family SUV
+
+- Model/program: 2027 Hyundai Ioniq 9 Black Ink Edition Is a Stealthy Electric Family SUV
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a71139452/2027-hyundai-ioniq-9-black-ink-edition-details/)
+
+### View Interior Photos of the 2027 Nissan Rogue Hybrid
+
+- Model/program: View Interior Photos of the 2027 Nissan Rogue Hybrid
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74735378/2027-nissan-rogue-hybrid-test-interior-gallery/)
+
+### Tested: 2027 Nissan Rogue Hybrid Is Quick, Quiet, and Quite Impressive
+
+- Model/program: Tested: 2027 Nissan Rogue Hybrid Is Quick, Quiet, and Quite Impressive
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74700364/2027-nissan-rogue-hybrid-test/)
+
+### View Exterior Photos of the 2027 Nissan Rogue Hybrid
+
+- Model/program: View Exterior Photos of the 2027 Nissan Rogue Hybrid
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74735379/2027-nissan-rogue-hybrid-test-exterior-gallery/)
+
+### 15 Car Essentials for Your Next Winter Road Trip
+
+- Model/program: 15 Car Essentials for Your Next Winter Road Trip
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/shopping-advice/g42329615/winter-road-trip-essentials/)
+
+### We Test How Much Better the Lifted 2027 Honda Passport TrailSport Flexes
+
+- Model/program: We Test How Much Better the Lifted 2027 Honda Passport TrailSport Flexes
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74604235/2027-honda-passport-trailsport-suspension-test/)
 
 ### A 1582-HP Chinese Car Is Now the Fastest EV to Lap the ’Ring
 

@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 2752 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2762 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -19,6 +19,106 @@ Generated internal notes from 2752 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2350150/chinese-denza-z-sets-nurburgring-ev-record/)
+
+### This Electric Porsche 911 Project Car Makes Some Wild Claims For $700K
+
+- Model/program: This Electric Porsche 911 Project Car Makes Some Wild Claims For $700K
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348179/electric-porsche-911-project-wild-claims/)
+
+### The Mitsubishi Outlander PHEV Is Still Good, But Is Feeling Its Age
+
+- Model/program: The Mitsubishi Outlander PHEV Is Still Good, But Is Feeling Its Age
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350966/2026-mitsubishi-outlander-phev-review/)
+
+### Renault Insists The New Twingo Is Safe Despite Its Two-Star Euro NCAP Rating
+
+- Model/program: Renault Insists The New Twingo Is Safe Despite Its Two-Star Euro NCAP Rating
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351094/renault-twingo-2-star-euro-ncap/)
+
+### Mercedes Is Charging $14k To Paint The AMG GT 4-Door In Bright Orange
+
+- Model/program: Mercedes Is Charging $14k To Paint The AMG GT 4-Door In Bright Orange
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348154/mercedes-amg-gt-4-door-orange-record-package/)
+
+### Mazda CX-5 Gets A Sporty Makeover With Lowering Springs And Quad Tailpipes
+
+- Model/program: Mazda CX-5 Gets A Sporty Makeover With Lowering Springs And Quad Tailpipes
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348064/mazda-cx-5-sporty-makeover-autoexe/)
+
+### Need For Speed? This-500 HP BMW E46 M3 GTR Restomod Is Our Teenage Gaming Fantasy Made Real
+
+- Model/program: Need For Speed? This-500 HP BMW E46 M3 GTR Restomod Is Our Teenage Gaming Fantasy Made Real
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350549/bmw-m3-gtr-e46-restomod/)
+
+### The Microverdi Might Be The Perfect Mini-SUV For Europe
+
+- Model/program: The Microverdi Might Be The Perfect Mini-SUV For Europe
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350513/microverdi-electric-suv/)
+
+### Hyundai Is Growing Customer Racing With The Project N GT
+
+- Model/program: Hyundai Is Growing Customer Racing With The Project N GT
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350312/hyundai-project-n-gt-teaser/)
+
+### Here's What The Next Audi RS6 Sedan Could Look Like Without The Camo
+
+- Model/program: Here's What The Next Audi RS6 Sedan Could Look Like Without The Camo
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350174/next-audi-rs6-sedan-digital-render/)
+
+### Mazda Recalls RX-8 And Speed6 Over Takata Airbags
+
+- Model/program: Mazda Recalls RX-8 And Speed6 Over Takata Airbags
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348955/mazda-rx-8-speed6-takata-airbag-recall/)
 
 ### Subaru Teases Mystery Sports Car For Tokyo, And We Might Know What It Is
 
