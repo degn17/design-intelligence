@@ -2,13 +2,103 @@
 
 ## Current positioning
 
-Generated internal notes from 2762 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2771 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Toyota's 2027 GR Corolla Adds A New Color And Costs More
+
+- Model/program: Toyota's 2027 GR Corolla Adds A New Color And Costs More
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349187/2027-toyota-gr-corolla-usa/)
+
+### How Much You Should Expect To Spend On Toyota RAV4 Hybrid Battery Replacement
+
+- Model/program: How Much You Should Expect To Spend On Toyota RAV4 Hybrid Battery Replacement
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345464/how-much-spend-toyota-rav4-hybrid-battery-replacement/)
+
+### When Did Pontiac Stop Offering The Trans Am's Hood Bird?
+
+- Model/program: When Did Pontiac Stop Offering The Trans Am's Hood Bird?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345296/pontiac-trans-am-hood-bird-final-year/)
+
+### Where Cummins Manufactures Its Diesel (And Non-Diesel) Engines
+
+- Model/program: Where Cummins Manufactures Its Diesel (And Non-Diesel) Engines
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345217/where-cummins-manufactures-diesel-engines/)
+
+### These 12 Four-Door Sedans Are Ready To Take On Any Sports Car
+
+- Model/program: These 12 Four-Door Sedans Are Ready To Take On Any Sports Car
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345210/four-door-sedans-take-on-sports-cars/)
+
+### Bentley Flying Spur Virtuoso Wants You To Ditch The Opera House For The Back Seat
+
+- Model/program: Bentley Flying Spur Virtuoso Wants You To Ditch The Opera House For The Back Seat
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348199/bentley-flying-spur-virtuoso-collection/)
+
+### Lexus NX 350h Vs Toyota RAV4 Hybrid: What Changes Beyond The Engine?
+
+- Model/program: Lexus NX 350h Vs Toyota RAV4 Hybrid: What Changes Beyond The Engine?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345195/lexus-nx-350h-vs-toyota-rav4-hybrid-differences/)
+
+### Is Costco's Kirkland Motor Oil As Good As Name-Brand Oil? Here's Who Makes It
+
+- Model/program: Is Costco's Kirkland Motor Oil As Good As Name-Brand Oil? Here's Who Makes It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345191/costco-kirkland-brand-motor-oil-who-makes-it/)
+
+### Consumer Reports' Top Three Used 3-Row SUVs That Are Both Reliable And Under $25K
+
+- Model/program: Consumer Reports' Top Three Used 3-Row SUVs That Are Both Reliable And Under $25K
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345193/consumer-reports-top-three-reliable-used-3-row-suvs-under-25000-dollars/)
 
 ### China's BYD Denza Z Just Lapped The Ring Faster Than A 911 GT3, But Not A Corvette ZR1
 

@@ -2,13 +2,83 @@
 
 ## Current positioning
 
-Generated internal notes from 2079 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2086 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Here Are the 10 Most Popular Used Vehicles on Our Website in 2026
+
+- Model/program: Here Are the 10 Most Popular Used Vehicles on Our Website in 2026
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74700200/top-researched-used-vehicles-2026-car-and-driver/)
+
+### This AMC Javelin AMX Makes a Mustang Seem Normcore
+
+- Model/program: This AMC Javelin AMX Makes a Mustang Seem Normcore
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74743012/1974-amc-javeline-amx-bring-a-trailer-auction/)
+
+### The Best Odds: 2004-06 Volkswagen Phaeton
+
+- Model/program: The Best Odds: 2004-06 Volkswagen Phaeton
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74643120/the-best-odds-2004-2006-volkswagen-phaeton/)
+
+### Archive Road Test: 1983 Ford Escort GT Aims At Enthusiast Drivers
+
+- Model/program: Archive Road Test: 1983 Ford Escort GT Aims At Enthusiast Drivers
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74698757/1983-ford-escort-gt-archive-test/)
+
+### View Photos of the 1983 Ford Escort GT
+
+- Model/program: View Photos of the 1983 Ford Escort GT
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74681156/1983-ford-escort-gt-archive-test-gallery/)
+
+### Here Are the 10 Most Popular New Vehicles on Our Website in 2026
+
+- Model/program: Here Are the 10 Most Popular New Vehicles on Our Website in 2026
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74699906/top-researched-new-cars-2026-car-and-driver/)
+
+### On the Old Road with the Audrain Veteran Car Tour
+
+- Model/program: On the Old Road with the Audrain Veteran Car Tour
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74618470/audrain-veteran-car-tour/)
 
 ### Genesis Is Considering Multiple Engines for the Magma GT, Including a Racing-Derived V-8
 
