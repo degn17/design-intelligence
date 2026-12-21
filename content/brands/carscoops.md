@@ -2,13 +2,103 @@
 
 ## Current positioning
 
-Generated internal notes from 2771 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2780 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Jaguar Introduces Special Handling Kit For The Iconic E-Type
+
+- Model/program: Jaguar Introduces Special Handling Kit For The Iconic E-Type
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349509/classic-jaguar-e-type-handling-kit/)
+
+### How Expensive Is It To Replace A Honda CR-V Hybrid Battery?
+
+- Model/program: How Expensive Is It To Replace A Honda CR-V Hybrid Battery?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347261/honda-cr-v-hybrid-battery-replacement-what-it-costs/)
+
+### Why Aren't More EVs Using Hub Motors?
+
+- Model/program: Why Aren't More EVs Using Hub Motors?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346846/why-electric-vehicles-evs-are-not-all-using-hub-motors/)
+
+### This May Be Slowest Pony Car Ever Produced
+
+- Model/program: This May Be Slowest Pony Car Ever Produced
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346728/slowest-pony-car-ever-made-chevrolet-camaro-iron-duke-four-cylinder/)
+
+### Two Stories, A Full Bath, And Fully Furnished: The Largest Hummer Ever Made
+
+- Model/program: Two Stories, A Full Bath, And Fully Furnished: The Largest Hummer Ever Made
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346608/hummer-x3-largest-ever-made-two-stories-full-bathroom-kitchen-furniture/)
+
+### The 2027 Toyota Sequoia Trailhunter's Suspension Is Impressive On Every Surface
+
+- Model/program: The 2027 Toyota Sequoia Trailhunter's Suspension Is Impressive On Every Surface
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349419/2027-toyota-sequoia-trailhunter-drive/)
+
+### Chevrolet's Sprint Still Holds Record For Best Non-Hybrid EPA Gas Mileage
+
+- Model/program: Chevrolet's Sprint Still Holds Record For Best Non-Hybrid EPA Gas Mileage
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346589/1986-chevrolet-spring-40-mpg-best-non-hybrid-epa-gas-mileage/)
+
+### Here's How Dealerships Move Stagnant Inventory (Aka Cars It Can't Sell)
+
+- Model/program: Here's How Dealerships Move Stagnant Inventory (Aka Cars It Can't Sell)
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345913/how-dealerships-get-rid-of-cars-they-cant-sell/)
+
+### Porsche Panamera Engine Air Filters Are Harder To Replace Than You Might Realize
+
+- Model/program: Porsche Panamera Engine Air Filters Are Harder To Replace Than You Might Realize
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2345757/porsche-panamera-engine-air-filter-hard-to-replace/)
 
 ### Toyota's 2027 GR Corolla Adds A New Color And Costs More
 

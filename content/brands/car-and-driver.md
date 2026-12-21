@@ -2,13 +2,43 @@
 
 ## Current positioning
 
-Generated internal notes from 2086 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2089 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Dirtfish Rally School Adds a California Pop-Up Location
+
+- Model/program: Dirtfish Rally School Adds a California Pop-Up Location
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74744402/dirtfish-rally-school-california-popup/)
+
+### How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable
+
+- Model/program: How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74653343/best-looking-fun-affordable-cars-build-price-spec/)
+
+### This K-Car Was a South-of-the-Border Special
+
+- Model/program: This K-Car Was a South-of-the-Border Special
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74743048/1991-chrysler-spirit-bring-a-trailer-auction/)
 
 ### Here Are the 10 Most Popular Used Vehicles on Our Website in 2026
 
