@@ -2,13 +2,103 @@
 
 ## Current positioning
 
-Generated internal notes from 2780 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2789 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Mazda Is Tempting Us With A Mazda3 Hot Hatch At Tokyo
+
+- Model/program: Mazda Is Tempting Us With A Mazda3 Hot Hatch At Tokyo
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353631/mazda-3-spirit-racing-tokyo/)
+
+### You'll Need Almost $6 Million To Buy This Le Mans-Winning Jaguar
+
+- Model/program: You'll Need Almost $6 Million To Buy This Le Mans-Winning Jaguar
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2348917/jaguar-xj220lm-for-sale/)
+
+### Nio's All-New ET5T Is A Truly Sexy Estate For China
+
+- Model/program: Nio's All-New ET5T Is A Truly Sexy Estate For China
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353436/nio-et5-touring-china/)
+
+### Toyota Wants You To Change Lanes To The Beat Of Your Music
+
+- Model/program: Toyota Wants You To Change Lanes To The Beat Of Your Music
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2347574/toyota-patent-change-lanes-beat-of-music/)
+
+### Fake Identities, A Mercedes-AMG GT53, And A $684,000 Fraud Scheme
+
+- Model/program: Fake Identities, A Mercedes-AMG GT53, And A $684,000 Fraud Scheme
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353240/fake-identities-mercedes-amg-gt53-684000-fraud-scheme/)
+
+### The Acadia AT4 Is An SUV That GMC Fans Will Love
+
+- Model/program: The Acadia AT4 Is An SUV That GMC Fans Will Love
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346427/2027-gmc-acadia-at4-review/)
+
+### Mazda CX-5 Adventure And Trekking Concepts Look Ready For The Trail
+
+- Model/program: Mazda CX-5 Adventure And Trekking Concepts Look Ready For The Trail
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2352803/mazda-cx-5-adventure-trekking-concepts/)
+
+### A Mazda MX-5 With Porsche-Like Looks And A Hayabusa Heart Sounds Crazy Until You See It
+
+- Model/program: A Mazda MX-5 With Porsche-Like Looks And A Hayabusa Heart Sounds Crazy Until You See It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2352737/mazda-mx-5-sunrise-motor-sr-01/)
+
+### BYD Presses Ahead With Australian Ti7 Launch As JLR's Global Court Battle Expands
+
+- Model/program: BYD Presses Ahead With Australian Ti7 Launch As JLR's Global Court Battle Expands
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351827/byd-ti7-australia-jlr-lawsuit/)
 
 ### Jaguar Introduces Special Handling Kit For The Iconic E-Type
 

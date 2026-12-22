@@ -2,13 +2,93 @@
 
 ## Current positioning
 
-Generated internal notes from 2089 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2097 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Aston Martin Turned a Video Game Car into a Dakar Competitor
+
+- Model/program: Aston Martin Turned a Video Game Car into a Dakar Competitor
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74764360/aston-martin-amr-dreadnought-dakar-rally-2027-debut/)
+
+### This Might Be the Greatest Station Wagon of All Time. And It’s for Sale
+
+- Model/program: This Might Be the Greatest Station Wagon of All Time. And It’s for Sale
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74753723/volvo-850-super-touring-greatest-station-wagon-for-sale/)
+
+### Mazda 3 Hot Hatch Prototype Revealed Ahead of Tokyo Auto Salon
+
+- Model/program: Mazda 3 Hot Hatch Prototype Revealed Ahead of Tokyo Auto Salon
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74760775/mazda-spirit-racing-3-off-road-cx-5-tokyo-auto-salon/)
+
+### Report: Stellantis to Raise Prices Despite Slow Sales, Blames AI Chips
+
+- Model/program: Report: Stellantis to Raise Prices Despite Slow Sales, Blames AI Chips
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74759872/stellantis-price-hike-report/)
+
+### View Interior Photos of the 2027 Audi Q9
+
+- Model/program: View Interior Photos of the 2027 Audi Q9
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74698766/2027-audi-q9-test-interior-gallery/)
+
+### View Exterior Photos of the 2027 Audi Q9
+
+- Model/program: View Exterior Photos of the 2027 Audi Q9
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74697028/2027-audi-q9-test-exterior-gallery/)
+
+### Tested: The 2027 Audi Q9 Goes Big
+
+- Model/program: Tested: The 2027 Audi Q9 Goes Big
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74698890/2027-audi-q9-test/)
+
+### The Porsche 911 GT3 Cup Gets a Rally Kit to Take on Gravel Stages
+
+- Model/program: The Porsche 911 GT3 Cup Gets a Rally Kit to Take on Gravel Stages
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74750431/porsche-911-gt3-cup-rally-gt-kit-details/)
 
 ### Dirtfish Rally School Adds a California Pop-Up Location
 
