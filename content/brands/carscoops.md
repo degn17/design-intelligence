@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 2789 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2800 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -19,6 +19,116 @@ Generated internal notes from 2789 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2353631/mazda-3-spirit-racing-tokyo/)
+
+### Nissan's Nismo Festival Looks Like An Enthusiast's Dream
+
+- Model/program: Nissan's Nismo Festival Looks Like An Enthusiast's Dream
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349061/nismo-fest-2026/)
+
+### Jensen Stops Making Restomods, But The Wild Interceptor GTX Lives On
+
+- Model/program: Jensen Stops Making Restomods, But The Wild Interceptor GTX Lives On
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349060/jensen-interceptor-liquidation/)
+
+### Maserati's MCPura Could Ditch The V6 And Get The New V8 It's Always Needed
+
+- Model/program: Maserati's MCPura Could Ditch The V6 And Get The New V8 It's Always Needed
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349057/maserati-mcpura-v8/)
+
+### The Bugatti Tourbillon Uses Its Body Panels To Shape Its Sound Profile, Inside And Out
+
+- Model/program: The Bugatti Tourbillon Uses Its Body Panels To Shape Its Sound Profile, Inside And Out
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2354334/bugatti-tourbillon-speakers-body-panels/)
+
+### Subaru Is Gearing Up To Release Its First Wilderness EV
+
+- Model/program: Subaru Is Gearing Up To Release Its First Wilderness EV
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2354160/subaru-wilderness-ev-teaser/)
+
+### The Electric BMW M3 Is Quicker Around A Racetrack Than An M4 GT4
+
+- Model/program: The Electric BMW M3 Is Quicker Around A Racetrack Than An M4 GT4
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2354084/bmw-m3-electric-vs-m4-gt4-test/)
+
+### Aston Martin's Insane Dreadnought Dakar Car Uses A Twin-Turbo V6
+
+- Model/program: Aston Martin's Insane Dreadnought Dakar Car Uses A Twin-Turbo V6
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2354067/aston-martin-dreadnought-dakar/)
+
+### Don't Be Fooled By The Badges, Nissan's New Primera And Arizon EVs Are Pure China
+
+- Model/program: Don't Be Fooled By The Badges, Nissan's New Primera And Arizon EVs Are Pure China
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353655/nissan-primera-arizon-chinese-evs-brazil/)
+
+### This UK Firm Is Building A Ferrari Enzo With A Manual
+
+- Model/program: This UK Firm Is Building A Ferrari Enzo With A Manual
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353625/ferrari-enzo-manual-swap/)
+
+### Chevrolet Captiva XL Is A Rebadged Chinese SUV For The Middle East
+
+- Model/program: Chevrolet Captiva XL Is A Rebadged Chinese SUV For The Middle East
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349053/chevrolet-captiva-xl-middle-east-rebadge/)
+
+### Old Nissan Qashqai Refuses To Die, Gains Larger Screens In China
+
+- Model/program: Old Nissan Qashqai Refuses To Die, Gains Larger Screens In China
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353669/old-nissan-qashqai-gets-larger-screens-china/)
 
 ### You'll Need Almost $6 Million To Buy This Le Mans-Winning Jaguar
 

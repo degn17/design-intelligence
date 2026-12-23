@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 2097 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2105 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -19,6 +19,86 @@ Generated internal notes from 2097 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/news/a74764360/aston-martin-amr-dreadnought-dakar-rally-2027-debut/)
+
+### Honda to Reveal a New HRC-Tuned Civic Type R at the Tokyo Auto Show
+
+- Model/program: Honda to Reveal a New HRC-Tuned Civic Type R at the Tokyo Auto Show
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74774960/honda-civic-type-r-hrc-tokyo-auto-show-reveal/)
+
+### View Photos of 1977 Buick LeSabre Sport Coupe
+
+- Model/program: View Photos of 1977 Buick LeSabre Sport Coupe
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74761121/1977-buick-lesabre-sport-coupe-archive-test-gallery/)
+
+### Test: 1977 Buick LeSabre Sport Coupe Doesn’t Beat Around the Bush
+
+- Model/program: Test: 1977 Buick LeSabre Sport Coupe Doesn’t Beat Around the Bush
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74711191/1977-buick-lesabre-sport-coupe-archive-test/)
+
+### The Rimac Nevera Hypercar Is Dead, and There Won’t Be a Successor
+
+- Model/program: The Rimac Nevera Hypercar Is Dead, and There Won’t Be a Successor
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74774574/rimac-nevera-electric-hypercar-end-production/)
+
+### Subaru’s Off-Road Wilderness Trim Is Finally Coming to One of Its EVs
+
+- Model/program: Subaru’s Off-Road Wilderness Trim Is Finally Coming to One of Its EVs
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74773461/subaru-uncharted-wilderness-teaser/)
+
+### Nissan College Students Give a New Z an Ariya Face Transplant
+
+- Model/program: Nissan College Students Give a New Z an Ariya Face Transplant
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74773199/nissan-ariya-faced-z-college-students/)
+
+### 2027 Subaru Forester Hybrid
+
+- Model/program: 2027 Subaru Forester Hybrid
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/subaru/forester-hybrid)
+
+### Slate Begins Production of Its Tiny, Affordable Electric Truck
+
+- Model/program: Slate Begins Production of Its Tiny, Affordable Electric Truck
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74771535/slate-truck-production-begins/)
 
 ### This Might Be the Greatest Station Wagon of All Time. And It’s for Sale
 
