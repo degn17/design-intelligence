@@ -2,13 +2,103 @@
 
 ## Current positioning
 
-Generated internal notes from 2105 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2114 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Survey Says Honda Is the Most Reliable Automaker, Ram Is the Least
+
+- Model/program: Survey Says Honda Is the Most Reliable Automaker, Ram Is the Least
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74776939/most-least-reliable-car-brands-survey-2027/)
+
+### Nissan Is Reportedly Considering Sourcing Hybrid Powertrains from Toyota
+
+- Model/program: Nissan Is Reportedly Considering Sourcing Hybrid Powertrains from Toyota
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74784856/toyota-nissan-consider-hybrid-engine-partnership/)
+
+### View Interior Photos of the 2027 Honda CR-V Hybrid Sport Touring
+
+- Model/program: View Interior Photos of the 2027 Honda CR-V Hybrid Sport Touring
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74783244/2027-honda-cr-v-hybrid-sport-touring-test-interior-gallery/)
+
+### View Exterior Photos of the 2027 Honda CR-V Hybrid Sport Touring
+
+- Model/program: View Exterior Photos of the 2027 Honda CR-V Hybrid Sport Touring
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74760771/2027-honda-cr-v-hybrid-sport-touring-test-gallery/)
+
+### View Photos of the 2026 Toyota RAV4 Limited AWD
+
+- Model/program: View Photos of the 2026 Toyota RAV4 Limited AWD
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74761224/2026-toyota-rav4-limited-awd-test-gallery/)
+
+### Tested: New Nissan Rogue Hybrid Takes on the Honda CR-V and Toyota RAV4
+
+- Model/program: Tested: New Nissan Rogue Hybrid Takes on the Honda CR-V and Toyota RAV4
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/comparison-test/a74735174/2027-nissan-rogue-honda-cr-v-toyota-rav4-hybrid-compact-suv-comparison-test/)
+
+### Manual Transmissions Are More Popular on the Ford Mustang Dark Horse Than on the Mustang GT
+
+- Model/program: Manual Transmissions Are More Popular on the Ford Mustang Dark Horse Than on the Mustang GT
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74782598/ford-mustang-dark-horse-manual-transmissions-popular/)
+
+### Jaguar Classic Makes a Kit That Transforms an E-Type’s Handling
+
+- Model/program: Jaguar Classic Makes a Kit That Transforms an E-Type’s Handling
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74765864/jaguar-classic-e-type-handling-package/)
+
+### These Are the 10 Most Expensive Bring a Trailer Auctions of 2026
+
+- Model/program: These Are the 10 Most Expensive Bring a Trailer Auctions of 2026
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74710128/bring-a-trailer-most-expensive-auction-sales-2026/)
 
 ### Aston Martin Turned a Video Game Car into a Dakar Competitor
 

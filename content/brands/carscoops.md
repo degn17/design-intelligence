@@ -2,13 +2,73 @@
 
 ## Current positioning
 
-Generated internal notes from 2800 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2806 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Honda's HRC Civic Type R Is Headed For Production, And It Debuts In January
+
+- Model/program: Honda's HRC Civic Type R Is Headed For Production, And It Debuts In January
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2356091/honda-civic-type-r-hrc-production/)
+
+### This German Firm Wants To Turn The Revuelto Into A Legitimate Hypercar
+
+- Model/program: This German Firm Wants To Turn The Revuelto Into A Legitimate Hypercar
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349120/grail-automotive-galahad-hypercar/)
+
+### Even A Batmobile Has Serious Competition At This Auction
+
+- Model/program: Even A Batmobile Has Serious Competition At This Auction
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2355942/batmobile-tucson-auto-museum-auction/)
+
+### Why Do BMW's Neue Klasse EVs Use Round Battery Cells?
+
+- Model/program: Why Do BMW's Neue Klasse EVs Use Round Battery Cells?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349103/bmw-gen6-ev-batteries/)
+
+### The 2027 Kia Seltos Hybrid Feels Halfway To A Sportage
+
+- Model/program: The 2027 Kia Seltos Hybrid Feels Halfway To A Sportage
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349101/2027-kia-sportage-hybrid-review-australia/)
+
+### More Than 200 Doctors Raise Concerns About Reproductive Health Surrounding Upcoming Adelaide MotoGP
+
+- Model/program: More Than 200 Doctors Raise Concerns About Reproductive Health Surrounding Upcoming Adelaide MotoGP
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2349063/adelaide-motogp-health-concerns/)
 
 ### Mazda Is Tempting Us With A Mazda3 Hot Hatch At Tokyo
 
