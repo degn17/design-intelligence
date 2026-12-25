@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 2806 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2811 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -19,6 +19,56 @@ Generated internal notes from 2806 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2356091/honda-civic-type-r-hrc-production/)
+
+### HWA Is Building A New AMG Hammer With A 789 HP Twin-Turbo V8
+
+- Model/program: HWA Is Building A New AMG Hammer With A 789 HP Twin-Turbo V8
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350399/hwa-mercedes-benz-amg-hammer/)
+
+### Hyundai's Hydrogen Nexo Drives 912 Miles To Beat Toyota's Record
+
+- Model/program: Hyundai's Hydrogen Nexo Drives 912 Miles To Beat Toyota's Record
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350398/hyundai-nexo-hydrogen-fuel-cell-vehicle-guinness-record/)
+
+### The Condor T Is A Wild Armored Luxury Truck That You Can Actually Buy
+
+- Model/program: The Condor T Is A Wild Armored Luxury Truck That You Can Actually Buy
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350332/alpine-armoring-condor-t-armored-luxury-truck/)
+
+### This $500,000 Cummins-Powered Dodge Power Wagon Restomod Makes Luxury SUVs Look Soft
+
+- Model/program: This $500,000 Cummins-Powered Dodge Power Wagon Restomod Makes Luxury SUVs Look Soft
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350159/desert-power-wagons-cummins-snow-camo-suv/)
+
+### Nissan Still Hasn't Built A New Silvia, So Its Students Welded One Out Of A 370Z And An Ariya
+
+- Model/program: Nissan Still Hasn't Built A New Silvia, So Its Students Welded One Out Of A 370Z And An Ariya
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2356113/nissan-students-build-silvia-from-370z-ariya/)
 
 ### This German Firm Wants To Turn The Revuelto Into A Legitimate Hypercar
 

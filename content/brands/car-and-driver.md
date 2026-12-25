@@ -2,13 +2,53 @@
 
 ## Current positioning
 
-Generated internal notes from 2114 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2118 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Hyundai Reveals More Details on the 2028 Santa Fe, Including a New Trim Level
+
+- Model/program: Hyundai Reveals More Details on the 2028 Santa Fe, Including a New Trim Level
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74790942/2028-hyundai-santa-fe-korea-details/)
+
+### Bugatti Exec Explains How Clients Are Chosen for One-Off Commissions
+
+- Model/program: Bugatti Exec Explains How Clients Are Chosen for One-Off Commissions
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74786672/bugatti-one-off-cars-clients-chosen-explained/)
+
+### These Are the 10 Coolest Concept Cars Revealed in 2026
+
+- Model/program: These Are the 10 Coolest Concept Cars Revealed in 2026
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74754966/10-coolest-concept-cars-revealed-2026/)
+
+### How We’d Spec It: Suggestions for Santa’s Next Sleigh
+
+- Model/program: How We’d Spec It: Suggestions for Santa’s Next Sleigh
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74655081/santas-next-sleigh-build-price-spec/)
 
 ### Survey Says Honda Is the Most Reliable Automaker, Ram Is the Least
 
