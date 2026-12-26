@@ -2,13 +2,43 @@
 
 ## Current positioning
 
-Generated internal notes from 2811 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2814 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Turn Your Ford F-150 Into A 725-HP Sleeper With Roush's $10,000 Supercharger
+
+- Model/program: Turn Your Ford F-150 Into A 725-HP Sleeper With Roush's $10,000 Supercharger
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350401/ford-f-150-roush-supercharger-kit/)
+
+### A London Streetwear Brand Just Put Its Stamp On A One-Off Bentley Continental GT Speed
+
+- Model/program: A London Streetwear Brand Just Put Its Stamp On A One-Off Bentley Continental GT Speed
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350393/bentley-continental-gt-speed-convertible-picante/)
+
+### Russia's Stretched Lada Limo Gets A Massive 10 HP Boost And A Price Cut
+
+- Model/program: Russia's Stretched Lada Limo Gets A Massive 10 HP Boost And A Price Cut
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2350333/russia-stretched-lada-aura-limo/)
 
 ### Honda's HRC Civic Type R Is Headed For Production, And It Debuts In January
 

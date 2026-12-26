@@ -2,13 +2,73 @@
 
 ## Current positioning
 
-Generated internal notes from 2118 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2124 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### View Photos of the 1979 Plymouth Fire Arrow
+
+- Model/program: View Photos of the 1979 Plymouth Fire Arrow
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74774250/1979-plymouth-fire-arrow-archive-test-gallery/)
+
+### 1979 Plymouth Fire Arrow Test: Shoot First, Ask Questions Later
+
+- Model/program: 1979 Plymouth Fire Arrow Test: Shoot First, Ask Questions Later
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74731183/1979-plymouth-fire-arrow-achive-test/)
+
+### Car and Driver's Best Images of 2026
+
+- Model/program: Car and Driver's Best Images of 2026
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74786927/car-and-drivers-best-images-2026/)
+
+### These Are the New Cars We’re Most Excited to Drive in 2027
+
+- Model/program: These Are the New Cars We’re Most Excited to Drive in 2027
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74656221/cars-we-cant-wait-to-drive-2027/)
+
+### This Kit Lets You Swap an LS V-8 into a First-Gen Porsche Cayenne
+
+- Model/program: This Kit Lets You Swap an LS V-8 into a First-Gen Porsche Cayenne
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74765773/first-generation-porsche-cayenne-ls-v8-swap/)
+
+### These Are Car and Driver's 10 Most Popular Stories of 2026
+
+- Model/program: These Are Car and Driver's 10 Most Popular Stories of 2026
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74773606/car-and-driver-10-most-popular-stories-2026/)
 
 ### Hyundai Reveals More Details on the 2028 Santa Fe, Including a New Trim Level
 

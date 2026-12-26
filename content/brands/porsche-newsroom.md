@@ -2,13 +2,203 @@
 
 ## Current positioning
 
-Generated internal notes from 192 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 211 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Community involvement: Porsche looks back on two international initiatives
+
+- Model/program: Community involvement: Porsche looks back on two international initiatives
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/sustainability/porsche-join-the-porsche-ride-training-recruitment-center-philippines--44052.html)
+
+### Sports car DNA on runners: the Porsche 911 meets its on-snow match
+
+- Model/program: Sports car DNA on runners: the Porsche 911 meets its on-snow match
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/scene-passion/porsche-911-carrera-4-gts-sledge-morerod-43976.html)
+
+### Porsche congratulates Manfred Schurti on his 85th birthday
+
+- Model/program: Porsche congratulates Manfred Schurti on his 85th birthday
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/history/porsche-manfred-schurti-85th-birthday-44043.html)
+
+### Boxster Christmas Special: the fourth generation
+
+- Model/program: Boxster Christmas Special: the fourth generation
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-982-44021.html)
+
+### Sunday Drives: a Porsche 356 Christmas vacation
+
+- Model/program: Sunday Drives: a Porsche 356 Christmas vacation
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/scene-passion/porsche-sunday-drives-florida-mark-pribanic-43965.html)
+
+### TMC plans to take over Cetitec’s business operations
+
+- Model/program: TMC plans to take over Cetitec’s business operations
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/company/porsche-tmc-plans-take-over-cetitec-s-business-operations-44040.html)
+
+### Out of the Comfort Zone: Porsche 911 GT3 Cup with Rally GT kit
+
+- Model/program: Out of the Comfort Zone: Porsche 911 GT3 Cup with Rally GT kit
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/motorsports/porsche-911-gt3-cup-rally-gt-kit-43968.html)
+
+### See you in about twenty years: Porsche continues the story of a special promise
+
+- Model/program: See you in about twenty years: Porsche continues the story of a special promise
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/company/porsche-business-card-commercial-20-years-later-44009.html)
+
+### Europe’s Battery Value Chain at a Crossroads
+
+- Model/program: Europe’s Battery Value Chain at a Crossroads
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/company/porsche-consulting-european-battery-value-chain-crossroad-44001.html)
+
+### Das Treffen 11 celebrates Porsche culture in Bangkok
+
+- Model/program: Das Treffen 11 celebrates Porsche culture in Bangkok
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/scene-passion/porsche-das-treffen-11-bangkok-43992.html)
+
+### Boxster Christmas Special: the third generation
+
+- Model/program: Boxster Christmas Special: the third generation
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-981-43985.html)
+
+### Dr Michael Leiters: “For the Love of Sports Cars”
+
+- Model/program: Dr Michael Leiters: “For the Love of Sports Cars”
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/company/porsche-interview-dr-michael-leiters-43971.html)
+
+### Porsche 99X Electric: From rocky start to Formula E champion
+
+- Model/program: Porsche 99X Electric: From rocky start to Formula E champion
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/history/porsche-single-seater-history-99x-electric-evo-formula-e-43950.html)
+
+### Mechanical resilience: the “100,000 club”
+
+- Model/program: Mechanical resilience: the “100,000 club”
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/history/porsche-100000-km-plaque-43939.html)
+
+### The architecture of drifting at the Porsche Arctic Center
+
+- Model/program: The architecture of drifting at the Porsche Arctic Center
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/scene-passion/porsche-ice-experience-arctic-center-levi-43737.html)
+
+### Jean-Philippe Parain to become Porsche's new Executive Board Member for Sales and Marketing
+
+- Model/program: Jean-Philippe Parain to become Porsche's new Executive Board Member for Sales and Marketing
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/company/porsche-executive-board-sales-marketing-jean-philippe-parain-43937.html)
+
+### Boxster Christmas Special: the second generation
+
+- Model/program: Boxster Christmas Special: the second generation
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-987-43917.html)
+
+### Porsche Motorsport 2027: Factory entries and customer racing
+
+- Model/program: Porsche Motorsport 2027: Factory entries and customer racing
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/ppdb/2026/12/porsche-motorsport-2027-factory-entries-and-customer-racing-worldwide.html)
+
+### Porsche sets the course for the next phase of development in Sales and Marketing
+
+- Model/program: Porsche sets the course for the next phase of development in Sales and Marketing
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Porsche Newsroom](https://newsroom.porsche.com/en/2026/company/porsche-sales-marketing-matthias-becker-43911.html)
 
 ### Porsche 911 GT3 R wins championships and races worldwide in 2026
 
