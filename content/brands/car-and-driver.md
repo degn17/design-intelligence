@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 2124 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2126 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -29,6 +29,26 @@ Generated internal notes from 2124 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Car and Driver](https://www.caranddriver.com/reviews/a74731183/1979-plymouth-fire-arrow-achive-test/)
+
+### If You Think the Hurricane Is Too Quiet, Dodge’s Direct Connection Has a Solution
+
+- Model/program: If You Think the Hurricane Is Too Quiet, Dodge’s Direct Connection Has a Solution
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74700166/dodge-charger-scat-pack-direct-connection-sound-aftermarket/)
+
+### BMW Once Built an M3 Hot Hatch Based on an E46 3-Series Cabriolet
+
+- Model/program: BMW Once Built an M3 Hot Hatch Based on an E46 3-Series Cabriolet
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74786807/bmw-m3-e46-hot-hatch-concept/)
 
 ### Car and Driver's Best Images of 2026
 

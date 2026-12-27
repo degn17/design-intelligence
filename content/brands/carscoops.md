@@ -2,13 +2,113 @@
 
 ## Current positioning
 
-Generated internal notes from 2814 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2824 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Nissan Just Killed Its Cheapest And Longest-Range Leaf
+
+- Model/program: Nissan Just Killed Its Cheapest And Longest-Range Leaf
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351694/2027-nissan-leaf-higher-price-lower-range/)
+
+### 3 Downsides Of Nitrogen-Filled Tires That Are Easy To Overlook
+
+- Model/program: 3 Downsides Of Nitrogen-Filled Tires That Are Easy To Overlook
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351674/downsides-nitrogen-filled-tires/)
+
+### Toyota Land Cruisers Are Expensive, But These Alternatives Cost Much Less
+
+- Model/program: Toyota Land Cruisers Are Expensive, But These Alternatives Cost Much Less
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351675/toyota-land-cruisers-expensive-alternatives-cheaper/)
+
+### Why California Banned Lead Wheel Weights (And What Replaced Them)
+
+- Model/program: Why California Banned Lead Wheel Weights (And What Replaced Them)
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351676/california-lead-wheel-weight-ban-explained/)
+
+### Why 2003-2004 Ford Mustang SVT Cobras Are Rising In Value
+
+- Model/program: Why 2003-2004 Ford Mustang SVT Cobras Are Rising In Value
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351678/why-2003-2004-terminator-new-edge-ford-mustang-svt-cobra-rising-value/)
+
+### Alpina's B6 3.5 S Was The Real OG M3
+
+- Model/program: Alpina's B6 3.5 S Was The Real OG M3
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351542/alpina-b6-3-5-s-bmw-e30-m3/)
+
+### How Difficult Is It To Import Older Skyline GT-Rs?
+
+- Model/program: How Difficult Is It To Import Older Skyline GT-Rs?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351460/how-difficult-import-vintage-classic-nissan-skyline-gt-r/)
+
+### Why Wasn't The Mazda RX-8 Turbocharged?
+
+- Model/program: Why Wasn't The Mazda RX-8 Turbocharged?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351459/why-mazda-rx-8-rotary-wankel-not-turbocharged/)
+
+### The Oldsmobile Cutlass Was Once America's Best-Selling Car, But It All Fell Apart
+
+- Model/program: The Oldsmobile Cutlass Was Once America's Best-Selling Car, But It All Fell Apart
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351458/oldsmobile-cutlass-america-best-selling-car/)
+
+### These Three Asian Cars Just Received Zero-Star Crash Ratings
+
+- Model/program: These Three Asian Cars Just Received Zero-Star Crash Ratings
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351448/zero-star-ancap-crash-test-ratings/)
 
 ### Turn Your Ford F-150 Into A 725-HP Sleeper With Roush's $10,000 Supercharger
 
