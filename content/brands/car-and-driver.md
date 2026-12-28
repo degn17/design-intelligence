@@ -2,13 +2,23 @@
 
 ## Current positioning
 
-Generated internal notes from 2126 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2127 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Porsche’s 911 Family to Expand with New Models Starting in 2027
+
+- Model/program: Porsche’s 911 Family to Expand with New Models Starting in 2027
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74709273/porsche-911-future-expanded-lineup-details/)
 
 ### View Photos of the 1979 Plymouth Fire Arrow
 

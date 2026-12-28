@@ -2,13 +2,113 @@
 
 ## Current positioning
 
-Generated internal notes from 2824 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2834 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Mansory's Lamborghini Temerario Is Like An SV, But Way Tackier
+
+- Model/program: Mansory's Lamborghini Temerario Is Like An SV, But Way Tackier
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2346422/mansory-lamborghini-temerario/)
+
+### Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure
+
+- Model/program: Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2352698/why-ford-mustang-shelby-gt350-flat-plane-crank-voodoo-v8-reputation-engine-failure/)
+
+### The 5 Coolest Cars Coming To America In 2027
+
+- Model/program: The 5 Coolest Cars Coming To America In 2027
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2352417/cars-coming-to-america-in-2027/)
+
+### How Much The Nissan Skyline GT-R's Horsepower Has Risen Since Its 1969 Debut
+
+- Model/program: How Much The Nissan Skyline GT-R's Horsepower Has Risen Since Its 1969 Debut
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2352406/how-horsepower-increased-nissan-skyline-gt-r-since-1969-debut/)
+
+### What Are The Differences Between Dual Clutch And Traditional Automatic Transmissions?
+
+- Model/program: What Are The Differences Between Dual Clutch And Traditional Automatic Transmissions?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351765/dct-vs-traditional-automatic-transmission-differences/)
+
+### Police Said The Tonale Couldn't Handle Pursuits, So Alfa Romeo Fixed It
+
+- Model/program: Police Said The Tonale Couldn't Handle Pursuits, So Alfa Romeo Fixed It
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update/)
+
+### You Could Buy A Brand-New 16-Cylinder Cadillac In The '90s, But It Was Weird
+
+- Model/program: You Could Buy A Brand-New 16-Cylinder Cadillac In The '90s, But It Was Weird
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351763/cadillac-mosler-twinstar-16-cylinders/)
+
+### The Warning Signs That Mean It May Be Time To Stop Driving
+
+- Model/program: The Warning Signs That Mean It May Be Time To Stop Driving
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2352302/when-should-someone-stop-driving/)
+
+### If You Want 300,000 Miles Out Of Your Vehicle, These Are Your Best Bet
+
+- Model/program: If You Want 300,000 Miles Out Of Your Vehicle, These Are Your Best Bet
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351762/vehicles-that-can-last-300000-miles/)
+
+### This Kit Turns Retired Porsche Race Cars Into Road-Legal Rally Monsters
+
+- Model/program: This Kit Turns Retired Porsche Race Cars Into Road-Legal Rally Monsters
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2351841/porsche-911-gt3-cup-rally-car-kit/)
 
 ### Nissan Just Killed Its Cheapest And Longest-Range Leaf
 
