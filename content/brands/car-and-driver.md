@@ -2,13 +2,83 @@
 
 ## Current positioning
 
-Generated internal notes from 2127 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2134 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Toyota Plans to Start Producing Solid-State Batteries as Soon as 2027
+
+- Model/program: Toyota Plans to Start Producing Solid-State Batteries as Soon as 2027
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74805967/toyota-solid-state-batteries-on-track-2027-2028/)
+
+### The AWD Version of the New Mercedes-Benz CLA Hybrid Will Arrive in Mid-2027
+
+- Model/program: The AWD Version of the New Mercedes-Benz CLA Hybrid Will Arrive in Mid-2027
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74805696/2027-mercedes-benz-cla-class-awd-4matic/)
+
+### Report: The Chevy Blazer EV Looks Like It Won’t Get a Second Generation
+
+- Model/program: Report: The Chevy Blazer EV Looks Like It Won’t Get a Second Generation
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74805278/chevy-blazer-ev-not-getting-second-generation/)
+
+### What Car Books We’re Reading Over the Holidays
+
+- Model/program: What Car Books We’re Reading Over the Holidays
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74764946/car-books-holiday-reading/)
+
+### Tested: The FWD 2027 Kia Seltos EX Prioritizes Stuff and Smoothness over Speed
+
+- Model/program: Tested: The FWD 2027 Kia Seltos EX Prioritizes Stuff and Smoothness over Speed
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74772360/2027-kia-seltos-ex-test/)
+
+### View Exterior Photos of the 2027 Kia Seltos EX
+
+- Model/program: View Exterior Photos of the 2027 Kia Seltos EX
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74781602/2027-kia-seltos-ex-test-exterior-gallery/)
+
+### View Interior Photos of the 2027 Kia Seltos EX
+
+- Model/program: View Interior Photos of the 2027 Kia Seltos EX
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74781641/2027-kia-seltos-ex-test-interior-gallery/)
 
 ### Porsche’s 911 Family to Expand with New Models Starting in 2027
 

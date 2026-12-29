@@ -2,13 +2,133 @@
 
 ## Current positioning
 
-Generated internal notes from 2834 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2846 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### First Tesla Cybercab 'Customer' Takes Delivery Of Car He Can't Drive
+
+- Model/program: First Tesla Cybercab 'Customer' Takes Delivery Of Car He Can't Drive
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2358565/first-tesla-cybercab-delivery/)
+
+### Fiat Teases Yet Another Small Car For Brussels Debut
+
+- Model/program: Fiat Teases Yet Another Small Car For Brussels Debut
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2358553/fiat-teases-small-car-brussels-motor-show-2027/)
+
+### Toyota Could Supply Long-Time Rival Nissan With Its Hybrids: Report
+
+- Model/program: Toyota Could Supply Long-Time Rival Nissan With Its Hybrids: Report
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2358541/toyota-could-supply-nissan-hybrids/)
+
+### Only 10 Drivers Will Get This Manual Honda Civic In A Blacked-Out Dodge Challenger Suit
+
+- Model/program: Only 10 Drivers Will Get This Manual Honda Civic In A Blacked-Out Dodge Challenger Suit
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353920/m55-rs-type-b-dodge-challenger-clone/)
+
+### This Trio Of Porsche Halo Cars Are A Little Late For Halloween
+
+- Model/program: This Trio Of Porsche Halo Cars Are A Little Late For Halloween
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2358427/porsche-918-carrera-gt-959-auction/)
+
+### Nissan Heads To The Tokyo Auto Show With The Perfect Fairlady Z
+
+- Model/program: Nissan Heads To The Tokyo Auto Show With The Perfect Fairlady Z
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353934/nissan-z-tokyo-auto-salon/)
+
+### Deadly Gases Could Seep Into Ford Escape And Bronco Sport, Even As They're Being Driven
+
+- Model/program: Deadly Gases Could Seep Into Ford Escape And Bronco Sport, Even As They're Being Driven
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2358104/deadly-gases-ford-escape-bronco-sport-recall/)
+
+### BMW Reveals Another Stillborn M Car From Its Vault
+
+- Model/program: BMW Reveals Another Stillborn M Car From Its Vault
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353928/e39-bmw-m5-touring-prototype/)
+
+### Toyota's Celica WRC Car Is Launching Next Month
+
+- Model/program: Toyota's Celica WRC Car Is Launching Next Month
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2357868/toyota-celica-wrc-tokyo-auto-salon/)
+
+### Toyota Gave This Next-Gen Corolla Video Its Blessing, But It's Not What You Think
+
+- Model/program: Toyota Gave This Next-Gen Corolla Video Its Blessing, But It's Not What You Think
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2357778/toyota-corolla-next-gen-video-contest/)
+
+### VW's Latest Teaser Looks Like A Camaro, But Don't Get Too Excited
+
+- Model/program: VW's Latest Teaser Looks Like A Camaro, But Don't Get Too Excited
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2357390/vw-tokyo-auto-salon-teaser-looks-like-camaro/)
+
+### Zeekr's New 009 Has Real Diamonds And Jades
+
+- Model/program: Zeekr's New 009 Has Real Diamonds And Jades
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades/)
 
 ### Mansory's Lamborghini Temerario Is Like An SV, But Way Tackier
 
