@@ -2,13 +2,73 @@
 
 ## Current positioning
 
-Generated internal notes from 2134 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2140 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### 300-HP Toyota GR Celica Rally Car to Debut at Tokyo Auto Salon
+
+- Model/program: 300-HP Toyota GR Celica Rally Car to Debut at Tokyo Auto Salon
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74813152/toyota-gr-celica-rally1-debut/)
+
+### Alfa Romeo and Maserati’s Futures Hinge on New Models with Divergent Platforms
+
+- Model/program: Alfa Romeo and Maserati’s Futures Hinge on New Models with Divergent Platforms
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74784325/alfa-romeo-maserati-future-details/)
+
+### Ford’s Carbon Monoxide Recall Intensifies as Automaker Warns Leak Can Happen While Driving
+
+- Model/program: Ford’s Carbon Monoxide Recall Intensifies as Automaker Warns Leak Can Happen While Driving
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74810963/ford-carbon-monoxide-recall-added-warning/)
+
+### Nissan and Honda Said to Be Discussing a Closer Partnership
+
+- Model/program: Nissan and Honda Said to Be Discussing a Closer Partnership
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74811288/nissan-honda-discussing-closer-partnership/)
+
+### Honda Fuel Pump Lawsuit Settlement Could Extend Warranty Coverage to 15 Years for More Than 6 Million Vehicles
+
+- Model/program: Honda Fuel Pump Lawsuit Settlement Could Extend Warranty Coverage to 15 Years for More Than 6 Million Vehicles
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74811099/honda-fuel-pump-lawsuit-settlement-warranty-extension/)
+
+### Volkswagen Revives the Up Nameplate for Its Tiniest Electric City Car
+
+- Model/program: Volkswagen Revives the Up Nameplate for Its Tiniest Electric City Car
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74805924/volkswagen-id-up-name-announced/)
 
 ### Toyota Plans to Start Producing Solid-State Batteries as Soon as 2027
 

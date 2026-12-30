@@ -2,13 +2,33 @@
 
 ## Current positioning
 
-Generated internal notes from 2846 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2855 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Tesla Bans Cybercab Resales Under Threat Of A $50,000 Fine
+
+- Model/program: Tesla Bans Cybercab Resales Under Threat Of A $50,000 Fine
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/)
+
+### Not Even Purple And Pink Paint Stopped This Porsche 911 S/T From Selling For Almost $800k
+
+- Model/program: Not Even Purple And Pink Paint Stopped This Porsche 911 S/T From Selling For Almost $800k
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359624/purple-porsche-911-s-t-bat-auction/)
 
 ### First Tesla Cybercab 'Customer' Takes Delivery Of Car He Can't Drive
 
@@ -39,6 +59,76 @@ Generated internal notes from 2846 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2358541/toyota-could-supply-nissan-hybrids/)
+
+### Jay Leno Just Took Delivery Of This Green Carbon Fiber Czinger
+
+- Model/program: Jay Leno Just Took Delivery Of This Green Carbon Fiber Czinger
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359537/jay-leno-czinger-21c/)
+
+### GM Wants Carjackers To Find Themselves Being Driven To A Police Station
+
+- Model/program: GM Wants Carjackers To Find Themselves Being Driven To A Police Station
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359448/gm-carjackers-driven-police-station/)
+
+### Jaos Previews Custom Pajero, Patrol, Land Cruiser, And GX Ahead Of Tokyo Debut
+
+- Model/program: Jaos Previews Custom Pajero, Patrol, Land Cruiser, And GX Ahead Of Tokyo Debut
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359338/custom-pajero-patrol-land-cruiser-gx-tokyo/)
+
+### Believe It Or Not, Slate Has Actually Started Production Of Its Truck
+
+- Model/program: Believe It Or Not, Slate Has Actually Started Production Of Its Truck
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2357850/slate-auto-truck-production-started/)
+
+### 2026 Cadillac Escalade ESV Is A Bombardier For The Ground
+
+- Model/program: 2026 Cadillac Escalade ESV Is A Bombardier For The Ground
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359071/2026-cadillac-escalde-esv-review/)
+
+### Ford F-Series Celebrates 50 Years As America's Best-Selling Pickup
+
+- Model/program: Ford F-Series Celebrates 50 Years As America's Best-Selling Pickup
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck/)
+
+### Porsche Set To Unwrap Its Electric Boxster February 23
+
+- Model/program: Porsche Set To Unwrap Its Electric Boxster February 23
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2357752/porsche-boxster-electric-launch/)
 
 ### Only 10 Drivers Will Get This Manual Honda Civic In A Blacked-Out Dodge Challenger Suit
 
