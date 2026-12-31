@@ -2,13 +2,53 @@
 
 ## Current positioning
 
-Generated internal notes from 2140 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2144 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Tesla Cybercab Sales Agreement Includes a $50,000 Resale Penalty
+
+- Model/program: Tesla Cybercab Sales Agreement Includes a $50,000 Resale Penalty
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74818170/tesla-cybercab-resale-penalty/)
+
+### Porsche Confirms the New Electric Boxster Will Launch with a GTS Trim
+
+- Model/program: Porsche Confirms the New Electric Boxster Will Launch with a GTS Trim
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74818652/2028-porsche-718-boxster-gts-electric-confirmed/)
+
+### Tesla Launches a Track-Focused Tire Option for the Model 3 Performance
+
+- Model/program: Tesla Launches a Track-Focused Tire Option for the Model 3 Performance
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74772323/tesla-model-3-performance-track-tire-option/)
+
+### NHTSA Expands Tesla Door Handle Investigation to Cover 3.7 Million Cars
+
+- Model/program: NHTSA Expands Tesla Door Handle Investigation to Cover 3.7 Million Cars
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74817492/nhtsa-tesla-door-handle-investigation/)
 
 ### 300-HP Toyota GR Celica Rally Car to Debut at Tokyo Auto Salon
 

@@ -2,7 +2,7 @@
 
 ## Current positioning
 
-Generated internal notes from 2855 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2863 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
@@ -29,6 +29,86 @@ Generated internal notes from 2855 clearly labeled source-attributed item(s). Tr
 - Proportion: Not assessed from RSS metadata. Manual source review required.
 - Graphic: Not assessed from RSS metadata. Manual source review required.
 - Source: [Carscoops](https://www.carscoops.com/2359624/purple-porsche-911-s-t-bat-auction/)
+
+### Should Anyone Pay $99K For This BMW M3 Wagon Conversion?
+
+- Model/program: Should Anyone Pay $99K For This BMW M3 Wagon Conversion?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2360388/bmw-m3-wagon-conversion-99000/)
+
+### This YouTuber Is Building A Mazda Miata With A Koenigsegg V8
+
+- Model/program: This YouTuber Is Building A Mazda Miata With A Koenigsegg V8
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359729/koenigsegg-regera-mazda-miata-swap/)
+
+### Why The Heck Is FuelEconomy.gov Still Down?
+
+- Model/program: Why The Heck Is FuelEconomy.gov Still Down?
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2360323/fueleconomy-dot-gov-down/)
+
+### Next-Gen Kia Sportage And Hyundai Kona Lead A Massive 2027 Product Blitz
+
+- Model/program: Next-Gen Kia Sportage And Hyundai Kona Lead A Massive 2027 Product Blitz
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2360059/kia-sportage-kona-report/)
+
+### Vintage Modern's Big Sky Looks Like An Old Ford Bronco, But It's Actually New
+
+- Model/program: Vintage Modern's Big Sky Looks Like An Old Ford Bronco, But It's Actually New
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2357684/vintage-modern-big-sky-retro-ford-bronco-style-suv/)
+
+### Kia Debuting Body-Swap Vehicle Tech And New Logistics Robotics At CES 2027
+
+- Model/program: Kia Debuting Body-Swap Vehicle Tech And New Logistics Robotics At CES 2027
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2357661/kia-ces-2027-pbv-concepts-easy-swap-bodies/)
+
+### The Two-Pedal Toyota GR86 May Get A Serious Upgrade Borrowed From The GR Corolla
+
+- Model/program: The Two-Pedal Toyota GR86 May Get A Serious Upgrade Borrowed From The GR Corolla
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359718/toyota-gr88-automatic-report/)
+
+### Porsche May Build A Modern 930 'Whaletail' With A PDK Manual: Report
+
+- Model/program: Porsche May Build A Modern 930 'Whaletail' With A PDK Manual: Report
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/)
 
 ### First Tesla Cybercab 'Customer' Takes Delivery Of Car He Can't Drive
 
