@@ -2,13 +2,63 @@
 
 ## Current positioning
 
-Generated internal notes from 2863 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2868 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million
+
+- Model/program: Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million/)
+
+### Cosworth Expects To Keep Building Bespoke Engines For 'Many Decades'
+
+- Model/program: Cosworth Expects To Keep Building Bespoke Engines For 'Many Decades'
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359987/cosworth-expect-engines-decades/)
+
+### Chery's Audi Fastback Impersonator Goes On Sale In China For $10K
+
+- Model/program: Chery's Audi Fastback Impersonator Goes On Sale In China For $10K
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2360092/chery-arrizo-7-sale-china-10000/)
+
+### I'd Buy The Two-Door Dodge Charger, But Living With It Takes More Work
+
+- Model/program: I'd Buy The Two-Door Dodge Charger, But Living With It Takes More Work
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2360587/2027-dodge-charger-r-t-two-door-review/)
+
+### The BMW M135 May Have Gone Soft, But It's Still Fun
+
+- Model/program: The BMW M135 May Have Gone Soft, But It's Still Fun
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2357665/2026-bmw-m135-review/)
 
 ### Tesla Bans Cybercab Resales Under Threat Of A $50,000 Fine
 

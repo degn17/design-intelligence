@@ -2,13 +2,63 @@
 
 ## Current positioning
 
-Generated internal notes from 2144 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2149 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### View Photos of the 1977 Chevrolet Caprice Classic
+
+- Model/program: View Photos of the 1977 Chevrolet Caprice Classic
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/photos/a74796182/1977-chevrolet-caprice-classic-archive-test-gallery/)
+
+### 1977 Chevrolet Caprice Classic Test: Growing by Shrinking
+
+- Model/program: 1977 Chevrolet Caprice Classic Test: Growing by Shrinking
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/reviews/a74734790/1977-chevrolet-caprice-classic-archive-test/)
+
+### These Are the Quickest Cars (and One SUV) That We Tested in 2026
+
+- Model/program: These Are the Quickest Cars (and One SUV) That We Tested in 2026
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74770653/quickest-cars-tested-2026/)
+
+### A Stroll Among the Masterful Maseratis of the Umberto Panini Collection
+
+- Model/program: A Stroll Among the Masterful Maseratis of the Umberto Panini Collection
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74773059/maserati-umberto-panini-collection-details/)
+
+### Corvette Chief Engineer Says Chevrolet Is ‘Not Done with the C8’
+
+- Model/program: Corvette Chief Engineer Says Chevrolet Is ‘Not Done with the C8’
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74821026/corvette-chief-engineer-chevrolet-not-done-with-c8/)
 
 ### Tesla Cybercab Sales Agreement Includes a $50,000 Resale Penalty
 
