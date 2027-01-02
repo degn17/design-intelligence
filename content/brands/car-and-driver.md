@@ -2,13 +2,63 @@
 
 ## Current positioning
 
-Generated internal notes from 2149 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2154 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### The Dawn of Car Sales on the World Wide Web Is a Fascinating Story from Not That Long Ago
+
+- Model/program: The Dawn of Car Sales on the World Wide Web Is a Fascinating Story from Not That Long Ago
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74803302/first-click-story-of-dealernet-book-review/)
+
+### Toyota’s Two Wild Camry Project Cars Go Racing in Japan
+
+- Model/program: Toyota’s Two Wild Camry Project Cars Go Racing in Japan
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74819669/toyota-camry-race-cars-japan/)
+
+### GM Wants to Let Drivers Customize Their Steering Wheel Controls
+
+- Model/program: GM Wants to Let Drivers Customize Their Steering Wheel Controls
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74819395/gm-interchangeable-steering-wheel-control-patent/)
+
+### The Case for Optimism
+
+- Model/program: The Case for Optimism
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/features/a74824313/the-case-for-optimism/)
+
+### 61 Vehicles That Earned IIHS Top Safety Pick+ Ratings for 2026
+
+- Model/program: 61 Vehicles That Earned IIHS Top Safety Pick+ Ratings for 2026
+- Category: new_car
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Car and Driver](https://www.caranddriver.com/news/a74823473/iihs-top-safety-pick-cars-2026/)
 
 ### View Photos of the 1977 Chevrolet Caprice Classic
 

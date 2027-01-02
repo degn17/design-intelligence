@@ -2,13 +2,63 @@
 
 ## Current positioning
 
-Generated internal notes from 2868 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
+Generated internal notes from 2873 clearly labeled source-attributed item(s). Treat as draft intelligence pending human review.
 
 ## Repeated design keywords
 
 - Manual review required.
 
 ## Brand language observations
+
+### A Small U.S. Shop Is Bringing Back The Wild 1990s Romulus Predator
+
+- Model/program: A Small U.S. Shop Is Bringing Back The Wild 1990s Romulus Predator
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359431/romulus-predator-sema-return/)
+
+### Audi Has Approval To Start Level 4 Testing In Germany
+
+- Model/program: Audi Has Approval To Start Level 4 Testing In Germany
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2359158/audi-level-4-autonomy-germany/)
+
+### This One-Off Bugatti W16 Mistral Remembers A 1920s Icon
+
+- Model/program: This One-Off Bugatti W16 Mistral Remembers A 1920s Icon
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2358846/bugatti-mistral-royale/)
+
+### Stellantis Is Selling Its Entire Stake In An Indiana Battery Venture For $812 Million
+
+- Model/program: Stellantis Is Selling Its Entire Stake In An Indiana Battery Venture For $812 Million
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2361617/stellantis-selling-joint-venture-stake-battery-factory/)
+
+### Honey, I Shrunk The GT-R: Meet The Carbon Suzuki That Thinks It's A Skyline
+
+- Model/program: Honey, I Shrunk The GT-R: Meet The Carbon Suzuki That Thinks It's A Skyline
+- Category: other
+- Data status: Real · RSS
+- Observation: RSS-collected source item awaiting editorial design analysis.
+- Proportion: Not assessed from RSS metadata. Manual source review required.
+- Graphic: Not assessed from RSS metadata. Manual source review required.
+- Source: [Carscoops](https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon/)
 
 ### Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million
 
